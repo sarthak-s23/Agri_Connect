@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Farmer Support Center | AgriConnect</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231a6b3c'/%3E%3Cpath d='M32 14c-8 10-12 18-12 24a12 12 0 0 0 24 0c0-6-4-14-12-24z' fill='%238ee8ad'/%3E%3Cpath d='M32 22v26' stroke='%231a6b3c' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/themes.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/animations.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script src="../js/storage.js"></script>
+  <script src="../js/theme.js"></script>
+</head>
+<body data-page="support" data-page-title-key="support.pageTitle">
+  <div id="site-navbar-host"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb-agri">
+          <a href="../index.html" data-i18n="nav.home">Home</a>
+          <i class="bi bi-chevron-right small"></i>
+          <span data-i18n="nav.support">Support</span>
+        </div>
+        <h1 class="page-hero-title" data-i18n="support.pageTitle">Farmer Support Center</h1>
+        <p class="page-hero-subtitle" data-i18n="support.pageSubtitle">Practical FAQs, common pest & disease diagnostics, toll-free helplines, and a direct inquiry form.</p>
+      </div>
+    </section>
+
+    <section class="section-pad-sm">
+      <div class="container">
+        <h2 class="h4 mb-3" data-i18n="support.helplineTitle">Important Agricultural Helplines</h2>
+        <div class="row g-3 mb-5" id="support-helplines-grid"></div>
+
+        <h2 class="h4 mb-3" data-i18n="support.problemsTitle">Common Crop Problems & Actions</h2>
+        <div class="row g-4 mb-5" id="support-problems-grid"></div>
+
+        <div class="row g-4 align-items-start">
+          <div class="col-12 col-lg-6">
+            <h2 class="h4 mb-3" data-i18n="support.faqTitle">Frequently Asked Questions</h2>
+            <div class="accordion" id="support-faq-accordion"></div>
+          </div>
+
+          <div class="col-12 col-lg-6">
+            <div class="glass-panel-strong p-4">
+              <h2 class="h4 mb-1" data-i18n="support.formTitle">Ask an Agronomy Question (Demo Form)</h2>
+              <p class="small text-agri-muted mb-4" data-i18n="support.formSubtitle">Stored locally as a browser demo confirmation — no personal data leaves your device.</p>
+
+              <form id="support-inquiry-form" novalidate>
+                <div class="mb-3">
+                  <label for="inq-name" class="form-label" data-i18n="support.nameLabel">Full Name</label>
+                  <input type="text" class="form-control" id="inq-name" data-i18n-placeholder="support.namePlaceholder" placeholder="Enter your name" required>
+                  <div class="small text-danger mt-1" id="err-name" role="alert"></div>
+                </div>
+                <div class="row g-3 mb-3">
+                  <div class="col-12 col-sm-6">
+                    <label for="inq-phone" class="form-label" data-i18n="support.phoneLabel">Mobile Number</label>
+                    <input type="tel" class="form-control" id="inq-phone" maxlength="10" data-i18n-placeholder="support.phonePlaceholder" placeholder="10-digit mobile number" required>
+                    <div class="small text-danger mt-1" id="err-phone" role="alert"></div>
+                  </div>
+                  <div class="col-12 col-sm-6">
+                    <label for="inq-district" class="form-label" data-i18n="support.districtLabel">District / Region</label>
+                    <input type="text" class="form-control" id="inq-district" data-i18n-placeholder="support.districtPlaceholder" placeholder="e.g. Pune, Nashik">
+                  </div>
+                </div>
+                <div class="mb-3">
+                  <label for="inq-topic" class="form-label" data-i18n="support.topicLabel">Query Topic</label>
+                  <select class="form-select" id="inq-topic">
+                    <option value="crop" data-i18n="support.topicCrop">Crop Cultivation</option>
+                    <option value="pest" data-i18n="support.topicPest">Pest / Disease</option>
+                    <option value="scheme" data-i18n="support.topicScheme">Government Scheme</option>
+                    <option value="market" data-i18n="support.topicMarket">Market / Weather</option>
+                  </select>
+                </div>
+                <div class="mb-3">
+                  <label for="inq-message" class="form-label" data-i18n="support.messageLabel">Describe Your Question</label>
+                  <textarea class="form-control" id="inq-message" rows="4" data-i18n-placeholder="support.messagePlaceholder" placeholder="Share crop name, growth stage, or issue details..." required></textarea>
+                  <div class="small text-danger mt-1" id="err-message" role="alert"></div>
+                </div>
+                <button type="submit" class="btn btn-agri-primary w-100">
+                  <i class="bi bi-send"></i>
+                  <span data-i18n="support.submitBtn">Submit Question</span>
+                </button>
+              </form>
+              <div id="support-form-feedback"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-host"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  <script src="../js/utils.js"></script>
+  <script src="../js/language.js"></script>
+  <script src="../js/animations.js"></script>
+  <script src="../js/skeletons.js"></script>
+  <script src="../js/bookmarks.js"></script>
+  <script src="../js/search.js"></script>
+  <script src="../js/navigation.js"></script>
+  <script src="../js/bg-3d.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

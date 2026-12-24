@@ -1,0 +1,150 @@
+{
+  "isSampleData": true,
+  "lastUpdated": "2026-12-23",
+  "disclaimer": {
+    "en": "Sample regional weather dataset for demonstration — verify official IMD forecasts before making farm decisions.",
+    "mr": "हा नमुना प्रादेशिक हवामान डेटा आहे — शेती निर्णयांपूर्वी अधिकृत हवामान खात्याचा (IMD) अंदाज तपासा.",
+    "hi": "यह प्रदर्शन हेतु नमूना क्षेत्रीय मौसम डेटा है — कृषि निर्णय से पूर्व आधिकारिक IMD पूर्वानुमान जांचें।"
+  },
+  "regions": [
+    {
+      "id": "pune",
+      "name": { "en": "Pune", "mr": "पुणे", "hi": "पुणे" },
+      "temp": 27,
+      "feelsLike": 26,
+      "humidity": 48,
+      "rainfallMm": 0,
+      "windKmh": 12,
+      "uvIndex": 6,
+      "conditionIcon": "bi-cloud-sun",
+      "condition": { "en": "Partly Cloudy", "mr": "अंशतः ढगाळ", "hi": "आंशिक बादल" },
+      "advisory": {
+        "en": "Good window for Rabi wheat top-dressing and evening drip irrigation. Light morning dew may appear in low-lying valleys.",
+        "mr": "रब्बी गहू खत व्यवस्थापन व संध्याकाळच्या ठिबक सिंचनासाठी अनुकूल हवामान. दऱ्यांच्या भागात सकाळी हलके दव पडू शकते.",
+        "hi": "रबी गेहूं में उर्वरक प्रबंधन और शाम को ड्रिप सिंचाई के लिए उपयुक्त मौसम।"
+      },
+      "forecast": [
+        { "day": { "en": "Thu", "mr": "गुरु", "hi": "गुरु" }, "high": 28, "low": 15, "rain": 0, "icon": "bi-sun" },
+        { "day": { "en": "Fri", "mr": "शुक्र", "hi": "शुक्र" }, "high": 29, "low": 16, "rain": 5, "icon": "bi-cloud-sun" },
+        { "day": { "en": "Sat", "mr": "शनि", "hi": "शनि" }, "high": 27, "low": 15, "rain": 15, "icon": "bi-clouds" },
+        { "day": { "en": "Sun", "mr": "रवि", "hi": "रवि" }, "high": 26, "low": 14, "rain": 10, "icon": "bi-cloud-sun" },
+        { "day": { "en": "Mon", "mr": "सोम", "hi": "सोम" }, "high": 28, "low": 14, "rain": 0, "icon": "bi-sun" },
+        { "day": { "en": "Tue", "mr": "मंगळ", "hi": "मंगल" }, "high": 29, "low": 15, "rain": 0, "icon": "bi-sun" },
+        { "day": { "en": "Wed", "mr": "बुध", "hi": "बुध" }, "high": 30, "low": 16, "rain": 0, "icon": "bi-cloud-sun" }
+      ]
+    },
+    {
+      "id": "nashik",
+      "name": { "en": "Nashik", "mr": "नाशिक", "hi": "नासिक" },
+      "temp": 25,
+      "feelsLike": 24,
+      "humidity": 44,
+      "rainfallMm": 0,
+      "windKmh": 15,
+      "uvIndex": 7,
+      "conditionIcon": "bi-sun",
+      "condition": { "en": "Clear & Cool", "mr": "स्वच्छ व थंड", "hi": "साफ और ठंडा" },
+      "advisory": {
+        "en": "Monitor grape vineyards for powdery mildew due to cool nights (12–13°C). Ideal curing weather for harvested Rabi onion bulbs.",
+        "mr": "थंड रात्रीमुळे द्राक्ष बागांमध्ये भुरी रोगावर लक्ष ठेवा. कांदा साठवण व सुकवण्यासाठी उत्तम कोरडे हवामान.",
+        "hi": "ठंडी रातों के कारण अंगूर बागों में चूर्णिल आसिता की निगरानी रखें। प्याज सुखाने के लिए अनुकूल मौसम।"
+      },
+      "forecast": [
+        { "day": { "en": "Thu", "mr": "गुरु", "hi": "गुरु" }, "high": 26, "low": 12, "rain": 0, "icon": "bi-sun" },
+        { "day": { "en": "Fri", "mr": "शुक्र", "hi": "शुक्र" }, "high": 27, "low": 13, "rain": 0, "icon": "bi-sun" },
+        { "day": { "en": "Sat", "mr": "शनि", "hi": "शनि" }, "high": 26, "low": 12, "rain": 0, "icon": "bi-cloud-sun" },
+        { "day": { "en": "Sun", "mr": "रवि", "hi": "रवि" }, "high": 25, "low": 11, "rain": 0, "icon": "bi-sun" },
+        { "day": { "en": "Mon", "mr": "सोम", "hi": "सोम" }, "high": 27, "low": 12, "rain": 0, "icon": "bi-sun" },
+        { "day": { "en": "Tue", "mr": "मंगळ", "hi": "मंगल" }, "high": 28, "low": 13, "rain": 5, "icon": "bi-cloud-sun" },
+        { "day": { "en": "Wed", "mr": "बुध", "hi": "बुध" }, "high": 27, "low": 13, "rain": 0, "icon": "bi-sun" }
+      ]
+    },
+    {
+      "id": "nagpur",
+      "name": { "en": "Nagpur", "mr": "नागपूर", "hi": "नागपुर" },
+      "temp": 29,
+      "feelsLike": 28,
+      "humidity": 39,
+      "rainfallMm": 0,
+      "windKmh": 10,
+      "uvIndex": 7,
+      "conditionIcon": "bi-sun",
+      "condition": { "en": "Sunny & Dry", "mr": "उन्ह आणि कोरडे", "hi": "धूप और शुष्क" },
+      "advisory": {
+        "en": "Safe conditions for final cotton picking and grain drying. Irrigate chickpea and wheat lightly in the afternoon.",
+        "mr": "कापूस वेचणी व धान्य वाळवण्यासाठी अनुकूल हवामान. हरभरा व गहू पिकास दुपारी हलके पाणी द्या.",
+        "hi": "कपास चुनाई और अनाज सुखाने के लिए अनुकूल स्थिति। चना व गेहूं में हल्की सिंचाई करें।"
+      },
+      "forecast": [
+        { "day": { "en": "Thu", "mr": "गुरु", "hi": "गुरु" }, "high": 30, "low": 14, "rain": 0, "icon": "bi-sun" },
+        { "day": { "en": "Fri", "mr": "शुक्र", "hi": "शुक्र" }, "high": 31, "low": 15, "rain": 0, "icon": "bi-sun" },
+        { "day": { "en": "Sat", "mr": "शनि", "hi": "शनि" }, "high": 30, "low": 15, "rain": 0, "icon": "bi-sun" },
+        { "day": { "en": "Sun", "mr": "रवि", "hi": "रवि" }, "high": 29, "low": 13, "rain": 0, "icon": "bi-cloud-sun" },
+        { "day": { "en": "Mon", "mr": "सोम", "hi": "सोम" }, "high": 30, "low": 14, "rain": 0, "icon": "bi-sun" },
+        { "day": { "en": "Tue", "mr": "मंगळ", "hi": "मंगल" }, "high": 31, "low": 15, "rain": 0, "icon": "bi-sun" },
+        { "day": { "en": "Wed", "mr": "बुध", "hi": "बुध" }, "high": 31, "low": 16, "rain": 0, "icon": "bi-sun" }
+      ]
+    },
+    {
+      "id": "kolhapur",
+      "name": { "en": "Kolhapur", "mr": "कोल्हापूर", "hi": "कोल्हापुर" },
+      "temp": 28,
+      "feelsLike": 29,
+      "humidity": 61,
+      "rainfallMm": 2,
+      "windKmh": 14,
+      "uvIndex": 6,
+      "conditionIcon": "bi-cloud-drizzle",
+      "condition": { "en": "Mild & Humid", "mr": "सौम्य व दमट", "hi": "सौम्य और आर्द्र" },
+      "advisory": {
+        "en": "High moisture favors sugarcane tillering. Ensure good drainage in vegetable plots to prevent damping-off.",
+        "mr": "दमट हवामान ऊस फुटव्यासाठी उपयुक्त. भाजीपाला प्लॉटमध्ये पाण्याचा निचरा योग्य ठेवा.",
+        "hi": "नमी गन्ने की बढ़वार के लिए अनुकूल है। सब्जियों में जल निकासी सही रखें।"
+      },
+      "forecast": [
+        { "day": { "en": "Thu", "mr": "गुरु", "hi": "गुरु" }, "high": 29, "low": 18, "rain": 20, "icon": "bi-cloud-drizzle" },
+        { "day": { "en": "Fri", "mr": "शुक्र", "hi": "शुक्र" }, "high": 28, "low": 17, "rain": 15, "icon": "bi-clouds" },
+        { "day": { "en": "Sat", "mr": "शनि", "hi": "शनि" }, "high": 29, "low": 17, "rain": 5, "icon": "bi-cloud-sun" },
+        { "day": { "en": "Sun", "mr": "रवि", "hi": "रवि" }, "high": 30, "low": 18, "rain": 0, "icon": "bi-sun" },
+        { "day": { "en": "Mon", "mr": "सोम", "hi": "सोम" }, "high": 30, "low": 18, "rain": 0, "icon": "bi-cloud-sun" },
+        { "day": { "en": "Tue", "mr": "मंगळ", "hi": "मंगल" }, "high": 29, "low": 17, "rain": 10, "icon": "bi-cloud-sun" },
+        { "day": { "en": "Wed", "mr": "बुध", "hi": "बुध" }, "high": 28, "low": 17, "rain": 5, "icon": "bi-cloud-sun" }
+      ]
+    },
+    {
+      "id": "sambhajinagar",
+      "name": { "en": "Chh. Sambhajinagar", "mr": "छ. संभाजीनगर", "hi": "छ. संभाजीनगर" },
+      "temp": 27,
+      "feelsLike": 26,
+      "humidity": 42,
+      "rainfallMm": 0,
+      "windKmh": 16,
+      "uvIndex": 7,
+      "conditionIcon": "bi-wind",
+      "condition": { "en": "Breezy & Clear", "mr": "वारा व स्वच्छ", "hi": "हवादार और साफ" },
+      "advisory": {
+        "en": "Avoid spraying pesticides during peak midday gusts; schedule foliar sprays early morning before 9 AM.",
+        "mr": "दुपारी वाऱ्याच्या वेळी फवारणी टाळा; सकाळी ९ च्या आत फवारणी पूर्ण करा.",
+        "hi": "दोपहर की तेज हवा में छिड़काव न करें; सुबह 9 बजे से पहले छिड़काव पूरा करें।"
+      },
+      "forecast": [
+        { "day": { "en": "Thu", "mr": "गुरु", "hi": "गुरु" }, "high": 28, "low": 14, "rain": 0, "icon": "bi-sun" },
+        { "day": { "en": "Fri", "mr": "शुक्र", "hi": "शुक्र" }, "high": 28, "low": 13, "rain": 0, "icon": "bi-cloud-sun" },
+        { "day": { "en": "Sat", "mr": "शनि", "hi": "शनि" }, "high": 27, "low": 13, "rain": 0, "icon": "bi-sun" },
+        { "day": { "en": "Sun", "mr": "रवि", "hi": "रवि" }, "high": 27, "low": 12, "rain": 0, "icon": "bi-sun" },
+        { "day": { "en": "Mon", "mr": "सोम", "hi": "सोम" }, "high": 28, "low": 13, "rain": 0, "icon": "bi-sun" },
+        { "day": { "en": "Tue", "mr": "मंगळ", "hi": "मंगल" }, "high": 29, "low": 14, "rain": 0, "icon": "bi-cloud-sun" },
+        { "day": { "en": "Wed", "mr": "बुध", "hi": "बुध" }, "high": 29, "low": 14, "rain": 0, "icon": "bi-sun" }
+      ]
+    }
+  ],
+  "monthlyRainfall": {
+    "labels": {
+      "en": ["Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+      "mr": ["जून", "जुलै", "ऑगस्ट", "सप्टें", "ऑक्टो", "नोव्हें", "डिसें"],
+      "hi": ["जून", "जुलाई", "अगस्त", "सितं", "अक्टू", "नवं", "दिसं"]
+    },
+    "pune": [135, 210, 185, 145, 72, 22, 6],
+    "nagpur": [162, 298, 275, 180, 58, 12, 4]
+  }
+}

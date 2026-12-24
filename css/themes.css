@@ -1,0 +1,188 @@
+/* ==========================================================================
+   AgriConnect Design System — Themes & Typography
+   Supports Light, Dark, and System Default via [data-theme] attribute
+   ========================================================================== */
+
+:root {
+  color-scheme: light;
+
+  /* Typography */
+  --font-sans: 'Plus Jakarta Sans', 'Noto Sans Devanagari', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Plus Jakarta Sans', 'Noto Sans Devanagari', system-ui, sans-serif;
+
+  /* Brand Colors */
+  --brand-primary: #1a6b3c;
+  --brand-primary-hover: #145530;
+  --brand-primary-rgb: 26, 107, 60;
+  --brand-secondary: #2d9354;
+  --brand-accent: #d98a1f;
+  --brand-accent-rgb: 217, 138, 31;
+  --brand-accent-soft: #fff5e2;
+  --brand-mint: #e8f5ec;
+  --brand-teal: #1d7d76;
+
+  /* Semantic Status */
+  --status-success: #1f8a4c;
+  --status-warning: #c97a10;
+  --status-danger: #c63d3d;
+  --status-info: #1b6fa8;
+
+  /* Surfaces (Light) */
+  --bg-body: #f4f7f2;
+  --bg-mesh-1: rgba(45, 147, 84, 0.11);
+  --bg-mesh-2: rgba(217, 138, 31, 0.08);
+  --bg-surface: #ffffff;
+  --bg-surface-alt: #edf3ea;
+  --bg-surface-elevated: #ffffff;
+  --bg-input: #ffffff;
+  --bg-dropdown: #ffffff;
+  --bg-footer: #102017;
+
+  /* Text */
+  --text-primary: #14241b;
+  --text-secondary: #3f5548;
+  --text-muted: #5d7366;
+  --text-inverse: #f4f9f5;
+  --text-on-brand: #ffffff;
+  --text-link: #1a6b3c;
+
+  /* Borders & Dividers */
+  --border-color: rgba(20, 36, 27, 0.11);
+  --border-strong: rgba(26, 107, 60, 0.28);
+  --divider-color: rgba(20, 36, 27, 0.08);
+
+  /* Glassmorphism */
+  --glass-bg: rgba(255, 255, 255, 0.76);
+  --glass-bg-strong: rgba(255, 255, 255, 0.88);
+  --glass-bg-subtle: rgba(255, 255, 255, 0.56);
+  --glass-nav-bg: rgba(244, 247, 242, 0.84);
+  --glass-border: rgba(255, 255, 255, 0.65);
+  --glass-outline: rgba(26, 107, 60, 0.14);
+  --glass-blur: blur(14px) saturate(145%);
+  --glass-fallback-bg: rgba(255, 255, 255, 0.96);
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(16, 32, 23, 0.05);
+  --shadow-sm: 0 4px 12px rgba(16, 32, 23, 0.06);
+  --shadow-md: 0 12px 30px rgba(16, 32, 23, 0.08);
+  --shadow-lg: 0 22px 48px rgba(16, 32, 23, 0.12);
+  --shadow-brand: 0 10px 26px rgba(26, 107, 60, 0.24);
+
+  /* Skeleton Shimmer */
+  --skeleton-base: #e2e9df;
+  --skeleton-highlight: #f2f6f0;
+
+  /* Chart Palette */
+  --chart-grid: rgba(20, 36, 27, 0.09);
+  --chart-tick: #4a6053;
+  --chart-tooltip-bg: rgba(16, 32, 23, 0.94);
+  --chart-tooltip-text: #f4f9f5;
+
+  /* Radii & Spacing */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 180ms var(--ease-out);
+  --transition-base: 280ms var(--ease-out);
+  --transition-slow: 460ms var(--ease-out);
+
+  /* Bootstrap Overrides */
+  --bs-body-font-family: var(--font-sans);
+  --bs-body-bg: var(--bg-body);
+  --bs-body-color: var(--text-primary);
+  --bs-border-color: var(--border-color);
+  --bs-primary: var(--brand-primary);
+  --bs-primary-rgb: var(--brand-primary-rgb);
+  --bs-link-color: var(--text-link);
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --brand-primary: #44c477;
+  --brand-primary-hover: #5ad48b;
+  --brand-primary-rgb: 68, 196, 119;
+  --brand-secondary: #68d895;
+  --brand-accent: #f0b14b;
+  --brand-accent-rgb: 240, 177, 75;
+  --brand-accent-soft: rgba(240, 177, 75, 0.14);
+  --brand-mint: rgba(68, 196, 119, 0.14);
+  --brand-teal: #49c5bc;
+
+  --status-success: #4dd083;
+  --status-warning: #f0b14b;
+  --status-danger: #f06d6d;
+  --status-info: #58b4ec;
+
+  --bg-body: #0c1410;
+  --bg-mesh-1: rgba(68, 196, 119, 0.12);
+  --bg-mesh-2: rgba(240, 177, 75, 0.08);
+  --bg-surface: #142019;
+  --bg-surface-alt: #18271e;
+  --bg-surface-elevated: #1c2d23;
+  --bg-input: #111c16;
+  --bg-dropdown: #18271e;
+  --bg-footer: #070d0a;
+
+  --text-primary: #edf4ef;
+  --text-secondary: #bdd0c3;
+  --text-muted: #93ab9b;
+  --text-inverse: #0f1b14;
+  --text-on-brand: #07190e;
+  --text-link: #5cd48c;
+
+  --border-color: rgba(154, 214, 176, 0.15);
+  --border-strong: rgba(68, 196, 119, 0.4);
+  --divider-color: rgba(154, 214, 176, 0.1);
+
+  --glass-bg: rgba(20, 32, 25, 0.72);
+  --glass-bg-strong: rgba(20, 32, 25, 0.88);
+  --glass-bg-subtle: rgba(20, 32, 25, 0.5);
+  --glass-nav-bg: rgba(12, 20, 16, 0.82);
+  --glass-border: rgba(140, 218, 168, 0.16);
+  --glass-outline: rgba(68, 196, 119, 0.2);
+  --glass-fallback-bg: rgba(20, 32, 25, 0.96);
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-sm: 0 6px 18px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 14px 36px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 24px 56px rgba(0, 0, 0, 0.58);
+  --shadow-brand: 0 10px 28px rgba(68, 196, 119, 0.25);
+
+  --skeleton-base: #1b2a21;
+  --skeleton-highlight: #263a2e;
+
+  --chart-grid: rgba(189, 208, 195, 0.12);
+  --chart-tick: #a8bfb0;
+  --chart-tooltip-bg: rgba(10, 18, 13, 0.96);
+  --chart-tooltip-text: #eef6f0;
+
+  --bs-body-bg: var(--bg-body);
+  --bs-body-color: var(--text-primary);
+  --bs-border-color: var(--border-color);
+  --bs-primary: var(--brand-primary);
+  --bs-primary-rgb: var(--brand-primary-rgb);
+  --bs-link-color: var(--text-link);
+}
+
+/* Indic typography refinements for Marathi & Hindi */
+html[lang="mr"],
+html[lang="hi"] {
+  --font-sans: 'Noto Sans Devanagari', 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-display: 'Noto Sans Devanagari', 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+html[lang="mr"] body,
+html[lang="hi"] body {
+  line-height: 1.68;
+}
+
+html[lang="mr"] h1, html[lang="mr"] h2, html[lang="mr"] h3,
+html[lang="hi"] h1, html[lang="hi"] h2, html[lang="hi"] h3 {
+  line-height: 1.32;
+}

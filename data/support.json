@@ -1,0 +1,128 @@
+{
+  "faqs": [
+    {
+      "q": {
+        "en": "How do I test my farm soil health for free?",
+        "mr": "शेतातील मातीचे परीक्षण मोफत कसे करावे?",
+        "hi": "मैं अपनी खेत की मिट्टी की निःशुल्क जांच कैसे करा सकता हूं?"
+      },
+      "a": {
+        "en": "Collect a composite soil sample (6 inches deep from 8–10 zigzag points), shade-dry, mix well, and submit 500g at your nearest Krishi Vigyan Kendra (KVK) or district Soil Testing Lab under the Soil Health Card scheme.",
+        "mr": "शेतात ८-१० ठिकाणांहून ६ इंच खोलवर माती गोळा करून सावलीत वाळवा आणि ५०० ग्रॅम नमुना जवळच्या कृषी विज्ञान केंद्रात किंवा जिल्हा माती परीक्षण प्रयोगशाळेत जमा करा.",
+        "hi": "खेत के 8–10 स्थानों से 6 इंच गहराई से मिट्टी लेकर छांव में सुखाएं और 500 ग्राम नमूना नजदीकी कृषि विज्ञान केंद्र या मृदा परीक्षण प्रयोगशाला में जमा करें।"
+      }
+    },
+    {
+      "q": {
+        "en": "How can I save irrigation water without reducing crop yields?",
+        "mr": "उत्पादन कमी न होऊ देता सिंचनाचे पाणी कसे वाचवावे?",
+        "hi": "उपज कम किए बिना सिंचाई का पानी कैसे बचाएं?"
+      },
+      "a": {
+        "en": "Combine drip irrigation with organic straw or plastic mulching. This reduces surface evaporation by 35–45% and keeps fertilizer concentrated in the root zone.",
+        "mr": "ठिबक सिंचनासोबत पाचट किंवा मल्चिंग पेपरचा वापर केल्यास बाष्पीभवन ३५-४५% कमी होते आणि खते थेट मुळांशी पोहोचतात.",
+        "hi": "ड्रिप सिंचाई के साथ मल्चिंग अपनाने से वाष्पीकरण 35–45% घटता है और उर्वरक सीधे जड़ क्षेत्र में मिलता है।"
+      }
+    },
+    {
+      "q": {
+        "en": "Are the market prices and weather shown on AgriConnect live?",
+        "mr": "अ‍ॅग्रीकनेक्टवरील बाजारभाव व हवामान थेट (Live) आहेत का?",
+        "hi": "क्या एग्रीकनेक्ट पर दिखाए गए मंडी भाव और मौसम लाइव हैं?"
+      },
+      "a": {
+        "en": "No. Because AgriConnect is a frontend-only information portal without a live backend API, weather and mandi prices are clearly labeled sample datasets for awareness and learning. Always verify live rates on eNAM/Agmarknet and forecasts on IMD.",
+        "mr": "नाही. अ‍ॅग्रीकनेक्ट हे बॅकएंडशिवाय चालणारे फ्रंटएंड पोर्टल असल्याने बाजारभाव व हवामान हे नमुना (Sample) डेटा आहेत. अधिकृत माहितीसाठी Agmarknet/eNAM व IMD संकेतस्थळ पहा.",
+        "hi": "नहीं। एग्रीकनेक्ट बिना बैकएंड वाला फ्रंटएंड पोर्टल है, इसलिए मौसम व भाव नमूना (Sample) डेटा हैं। सटीक दरों के लिए eNAM/Agmarknet व IMD देखें।"
+      }
+    },
+    {
+      "q": {
+        "en": "How do I manage Pink Bollworm in Cotton safely?",
+        "mr": "कापसावरील शेंदरी बोंडअळीचे सुरक्षित नियंत्रण कसे करावे?",
+        "hi": "कपास में गुलाबी सुंडी का सुरक्षित नियंत्रण कैसे करें?"
+      },
+      "a": {
+        "en": "Follow Integrated Pest Management (IPM): install 5 pheromone traps/ha from 45 days after sowing, destroy old stalks after harvest, avoid extending the crop past 180 days, and spray neem-based bio-pesticides first.",
+        "mr": "एकात्मिक कीड व्यवस्थापन पाळा: ४५ दिवसांनी हेक्टरी ५ कामगंध सापळे लावा, फरदड घेणे टाळा व सुरुवातीला निंबोळी अर्काची फवारणी करा.",
+        "hi": "समेकित कीट प्रबंधन अपनाएं: 45 दिन पर 5 फेरोमोन ट्रैप/हे. लगाएं, पुरानी डंठल नष्ट करें और पहले नीम आधारित जैव कीटनाशक का उपयोग करें।"
+      }
+    },
+    {
+      "q": {
+        "en": "Will my bookmarked crops and language stay saved if I close the browser?",
+        "mr": "ब्राउझर बंद केल्यानंतर माझे बुकमार्क व निवडलेली भाषा जतन राहील का?",
+        "hi": "क्या ब्राउज़र बंद करने के बाद मेरे बुकमार्क और भाषा सुरक्षित रहेंगे?"
+      },
+      "a": {
+        "en": "Yes. Your saved crops, bookmarked schemes, theme mode, and preferred language (English, Marathi, or Hindi) are stored privately in your browser's LocalStorage.",
+        "mr": "होय. तुमची जतन केलेली पिके, योजना, थीम आणि निवडलेली भाषा (इंग्रजी, मराठी किंवा हिंदी) तुमच्या ब्राउझरच्या LocalStorage मध्ये सुरक्षित राहते.",
+        "hi": "हां। आपकी सहेजी गई फसलें, योजनाएं, थीम और चुनी गई भाषा आपके ब्राउज़र के LocalStorage में सुरक्षित रहती है।"
+      }
+    }
+  ],
+  "problems": [
+    {
+      "icon": "bi-bug",
+      "badge": { "en": "Pest Alert", "mr": "कीड जागरूकता", "hi": "कीट चेतावनी" },
+      "title": { "en": "Sucking Pests (Thrips / Aphids / Whitefly)", "mr": "रसशोषक किडी (फुलकिडे / मावा / पांढरी माशी)", "hi": "रस चूसने वाले कीट (थ्रिप्स / माहू / सफेद मक्खी)" },
+      "symptom": {
+        "en": "Leaves curl upward/downward, turn silvery or sticky with sooty mold.",
+        "mr": "पाने वाकडी होतात, चंदेरी रंगाची दिसतात किंवा चिकट द्रव जमा होतो.",
+        "hi": "पत्तियां मुड़ जाती हैं, चांदी जैसी चमकती हैं या चिपचिपी हो जाती हैं।"
+      },
+      "action": {
+        "en": "Use blue traps for thrips & yellow traps for whiteflies; spray 5% neem seed kernel extract (NSKE) early morning.",
+        "mr": "फुलकिड्यांसाठी निळे व पांढऱ्या माशीसाठी पिवळे चिकट सापळे लावा; ५% निंबोळी अर्क सकाळी फवारा.",
+        "hi": "थ्रिप्स हेतु नीले व सफेद मक्खी हेतु पीले ट्रैप लगाएं; सुबह 5% नीम अर्क छिड़कें।"
+      }
+    },
+    {
+      "icon": "bi-droplet-half",
+      "badge": { "en": "Fungal Disease", "mr": "बुरशीजन्य रोग", "hi": "फफूंद रोग" },
+      "title": { "en": "Blight & Powdery Mildew", "mr": "करपा आणि भुरी रोग", "hi": "झुलसा और चूर्णिल आसिता" },
+      "symptom": {
+        "en": "Brown concentric leaf spots or white powdery coating during humid/cool mornings.",
+        "mr": "पानांवर तपकिरी ठिपके किंवा दमट-थंड हवामानात पांढरी भुकटी दिसते.",
+        "hi": "पत्तियों पर भूरे धब्बे या आर्द्र-ठंडी सुबह में सफेद पाउडर जैसी परत।"
+      },
+      "action": {
+        "en": "Improve airflow via wider spacing, avoid overhead watering late evening, and rotate recommended bio/fungicides.",
+        "mr": "लागवड अंतर योग्य ठेवा, संध्याकाळी वरून पाणी देणे टाळा व तज्ज्ञांच्या सल्ल्याने बुरशीनाशक बदला.",
+        "hi": "उचित कतार दूरी रखें, शाम को ऊपर से सिंचाई टालें और जैव/फफूंदनाशक बदलकर प्रयोग करें।"
+      }
+    },
+    {
+      "icon": "bi-thermometer-half",
+      "badge": { "en": "Soil & Nutrition", "mr": "माती व पोषण", "hi": "मिट्टी व पोषण" },
+      "title": { "en": "Yellowing Leaves (Chlorosis)", "mr": "पाने पिवळी पडणे (क्लोरोसिस)", "hi": "पत्तियां पीली पड़ना (क्लोरोसिस)" },
+      "symptom": {
+        "en": "Older leaves yellowing signals nitrogen lack; young leaf yellowing with green veins points to iron/zinc deficiency.",
+        "mr": "जुनी पाने पिवळी पडल्यास नत्राची कमतरता; नवी पाने व हिरव्या शिरा असल्यास लोह किंवा झिंकची कमतरता.",
+        "hi": "पुरानी पत्तियां पीली हों तो नाइट्रोजन की कमी; नई पत्तियां पीली व नसें हरी हों तो लोहा/जिंक की कमी।"
+      },
+      "action": {
+        "en": "Get a soil health check and apply chelated micronutrients only as recommended.",
+        "mr": "माती परीक्षण करा आणि शिफारशीप्रमाणे चिलेटेड सूक्ष्म अन्नद्रव्यांची फवारणी करा.",
+        "hi": "मृदा परीक्षण कराएं और सलाह अनुसार चिलेटेड सूक्ष्म पोषक तत्वों का छिड़काव करें।"
+      }
+    }
+  ],
+  "helplines": [
+    {
+      "name": { "en": "Kisan Call Centre (Toll-Free)", "mr": "किसान कॉल सेंटर (टोल-फ्री)", "hi": "किसान कॉल सेंटर (टोल-फ्री)" },
+      "number": "1800-180-1551",
+      "note": { "en": "6:00 AM – 10:00 PM in Marathi, Hindi, English & 20+ languages.", "mr": "सकाळी ६ ते रात्री १० मराठी, हिंदी व इंग्रजीमध्ये उपलब्ध.", "hi": "सुबह 6 से रात 10 बजे हिंदी, मराठी व अंग्रेजी में उपलब्ध।" }
+    },
+    {
+      "name": { "en": "PM-KISAN Helpline", "mr": "पीएम-किसान हेल्पलाइन", "hi": "पीएम-किसान हेल्पलाइन" },
+      "number": "155261",
+      "note": { "en": "Official payment status & e-KYC guidance.", "mr": "अधिकृत हप्ता स्थिती व ई-केवायसी मार्गदर्शन.", "hi": "आधिकारिक किस्त स्थिति और ई-केवाईसी सहायता।" }
+    },
+    {
+      "name": { "en": "Agmarknet / e-NAM Market Portal", "mr": "अ‍ॅगमार्कनेट / ई-नाम बाजार पोर्टल", "hi": "एगमार्कनेट / ई-नाम पोर्टल" },
+      "number": "1800-270-0224",
+      "note": { "en": "Verify live daily APMC mandi rates.", "mr": "दैनिक अधिकृत बाजारभाव तपासणी.", "hi": "दैनिक सटीक मंडी भाव जांचने हेतु।" }
+    }
+  ]
+}

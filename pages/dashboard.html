@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Farmer Dashboard | AgriConnect</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231a6b3c'/%3E%3Cpath d='M32 14c-8 10-12 18-12 24a12 12 0 0 0 24 0c0-6-4-14-12-24z' fill='%238ee8ad'/%3E%3Cpath d='M32 22v26' stroke='%231a6b3c' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/themes.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/animations.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script src="../js/storage.js"></script>
+  <script src="../js/theme.js"></script>
+</head>
+<body data-page="dashboard" data-page-title-key="dashboard.pageTitle">
+  <div id="site-navbar-host"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb-agri">
+          <a href="../index.html" data-i18n="nav.home">Home</a>
+          <i class="bi bi-chevron-right small"></i>
+          <span data-i18n="nav.dashboard">Dashboard</span>
+        </div>
+        <h1 class="page-hero-title" data-i18n="dashboard.welcomeHeading">Welcome back, Farmer!</h1>
+        <p class="page-hero-subtitle" data-i18n="dashboard.pageSubtitle">Access your saved crops, bookmarked schemes, recently viewed guides, and personalized preferences.</p>
+      </div>
+    </section>
+
+    <section class="section-pad-sm">
+      <div class="container">
+        <!-- Stats -->
+        <div class="row g-3 mb-5">
+          <div class="col-6 col-lg-3"><div class="glass-panel stat-card"><div class="stat-icon"><i class="bi bi-bookmark-fill"></i></div><div class="stat-value" id="dash-count-crops">0</div><div class="stat-label" data-i18n="dashboard.savedCrops">Saved Crops</div></div></div>
+          <div class="col-6 col-lg-3"><div class="glass-panel stat-card"><div class="stat-icon"><i class="bi bi-bank"></i></div><div class="stat-value" id="dash-count-schemes">0</div><div class="stat-label" data-i18n="dashboard.savedSchemes">Saved Schemes</div></div></div>
+          <div class="col-6 col-lg-3"><div class="glass-panel stat-card"><div class="stat-icon"><i class="bi bi-clock-history"></i></div><div class="stat-value" id="dash-count-recent">0</div><div class="stat-label" data-i18n="dashboard.recentViews">Recently Viewed</div></div></div>
+          <div class="col-6 col-lg-3"><div class="glass-panel stat-card"><div class="stat-icon"><i class="bi bi-translate"></i></div><div class="stat-value fs-4" id="dash-active-lang">English</div><div class="stat-label" data-i18n="dashboard.activeLanguage">Active Language</div></div></div>
+        </div>
+
+        <!-- Preferences Panel -->
+        <div class="glass-panel-strong p-4 mb-5">
+          <h2 class="h5 mb-3" data-i18n="dashboard.prefsTitle">Personalization Preferences</h2>
+          <div class="row g-3 align-items-center">
+            <div class="col-12 col-md-4">
+              <label for="dash-theme-select" class="form-label" data-i18n="dashboard.prefsTheme">Theme Mode</label>
+              <select class="form-select" id="dash-theme-select">
+                <option value="light" data-i18n="nav.themeLight">Light Mode</option>
+                <option value="dark" data-i18n="nav.themeDark">Dark Mode</option>
+                <option value="system" data-i18n="nav.themeSystem">System Default</option>
+              </select>
+            </div>
+            <div class="col-12 col-md-4">
+              <label for="dash-lang-select" class="form-label" data-i18n="dashboard.prefsLang">Display Language</label>
+              <select class="form-select" id="dash-lang-select">
+                <option value="en">English</option>
+                <option value="mr">मराठी (Marathi)</option>
+                <option value="hi">हिन्दी (Hindi)</option>
+              </select>
+            </div>
+            <div class="col-12 col-md-4">
+              <div class="form-check form-switch mt-md-4 pt-md-2">
+                <input class="form-check-input" type="checkbox" role="switch" id="dash-motion-toggle">
+                <label class="form-check-label fw-semibold" for="dash-motion-toggle" data-i18n="dashboard.prefsMotion">Reduced Motion</label>
+                <div class="small text-agri-muted" data-i18n="dashboard.prefsMotionDesc">Minimize transitions and 3D rotation.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Saved Crops -->
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <h2 class="h4 mb-0" data-i18n="dashboard.savedCrops">Saved Crops</h2>
+          <button type="button" class="btn btn-outline-danger btn-sm" id="dash-clear-bookmarks" data-i18n="dashboard.clearAllBookmarks">Clear Saved Items</button>
+        </div>
+        <div class="row g-4 mb-5" id="dash-saved-crops"></div>
+
+        <!-- Saved Schemes -->
+        <h2 class="h4 mb-3" data-i18n="dashboard.savedSchemes">Saved Schemes</h2>
+        <div class="row g-3 mb-5" id="dash-saved-schemes"></div>
+
+        <!-- Recent Views -->
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <h2 class="h4 mb-0" data-i18n="dashboard.recentViews">Recently Viewed</h2>
+          <button type="button" class="btn btn-agri-outline btn-sm" id="dash-clear-recent" data-i18n="dashboard.clearRecent">Clear History</button>
+        </div>
+        <div class="row g-3 mb-5" id="dash-recent-crops"></div>
+
+        <!-- Quick Shortcuts -->
+        <h2 class="h4 mb-3" data-i18n="dashboard.shortcutsTitle">Quick Portal Shortcuts</h2>
+        <div class="row g-3">
+          <div class="col-6 col-md-3"><a href="crops.html" class="quick-link-tile"><i class="bi bi-flower1 fs-4 text-agri-primary"></i><span class="fw-bold" data-i18n="nav.crops">Crops</span></a></div>
+          <div class="col-6 col-md-3"><a href="weather.html" class="quick-link-tile"><i class="bi bi-cloud-sun fs-4 text-agri-accent"></i><span class="fw-bold" data-i18n="nav.weather">Weather</span></a></div>
+          <div class="col-6 col-md-3"><a href="market.html" class="quick-link-tile"><i class="bi bi-graph-up-arrow fs-4 text-agri-primary"></i><span class="fw-bold" data-i18n="nav.market">Market</span></a></div>
+          <div class="col-6 col-md-3"><a href="schemes.html" class="quick-link-tile"><i class="bi bi-bank fs-4 text-info"></i><span class="fw-bold" data-i18n="nav.schemes">Schemes</span></a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-host"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  <script src="../js/utils.js"></script>
+  <script src="../js/language.js"></script>
+  <script src="../js/animations.js"></script>
+  <script src="../js/skeletons.js"></script>
+  <script src="../js/bookmarks.js"></script>
+  <script src="../js/search.js"></script>
+  <script src="../js/navigation.js"></script>
+  <script src="../js/bg-3d.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

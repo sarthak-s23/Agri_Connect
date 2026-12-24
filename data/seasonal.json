@@ -1,0 +1,114 @@
+{
+  "seasons": [
+    {
+      "id": "kharif",
+      "icon": "bi-cloud-rain-heavy",
+      "months": { "en": "June – October", "mr": "जून – ऑक्टोबर", "hi": "जून – अक्टूबर" },
+      "title": { "en": "Kharif Season (Monsoon)", "mr": "खरीप हंगाम (पावसाळा)", "hi": "खरीफ मौसम (मानसून)" },
+      "summary": {
+        "en": "Driven by the southwest monsoon. Warm humidity supports rapid establishment of cereals, pulses, oilseeds, and fibre crops.",
+        "mr": "नैऋत्य मान्सूनवर आधारित मुख्य हंगाम. या काळात धान, सोयाबीन, कापूस व कडधान्ये घेतली जातात.",
+        "hi": "दक्षिण-पश्चिम मानसून पर आधारित मुख्य मौसम। धान, सोयाबीन, कपास और दलहन की खेती होती है।"
+      },
+      "recommendedCrops": [
+        { "en": "Paddy (Rice)", "mr": "भात (तांदूळ)", "hi": "धान" },
+        { "en": "Soybean", "mr": "सोयाबीन", "hi": "सोयाबीन" },
+        { "en": "Cotton", "mr": "कापूस", "hi": "कपास" },
+        { "en": "Tur (Pigeon Pea)", "mr": "तूर", "hi": "अरहर (तूर)" }
+      ],
+      "soilPrep": {
+        "en": "Deep summer ploughing followed by 2 harrowings; form Broad Bed Furrows (BBF) for drainage and moisture conservation.",
+        "mr": "उन्हाळी खोल नांगरट करून कुळवाच्या दोन पाळ्या द्या; पाण्याचा निचरा होण्यासाठी बीबीएफ सरी काढा.",
+        "hi": "गर्मी में गहरी जुताई और दो बार हैरोइंग करें; जल निकासी के लिए बीबीएफ मेड़ बनाएं।"
+      },
+      "irrigation": {
+        "en": "Primarily rainfed; keep protective farm-pond water ready for dry spells at flowering and pod filling.",
+        "mr": "मुख्यतः पावसावर आधारित; पावसाचा खंड पडल्यास शेततळ्यातून संरक्षित सिंचन करा.",
+        "hi": "मुख्यतः वर्षा आधारित; सूखे के समय खेत तालाब से जीवन रक्षक सिंचाई करें।"
+      },
+      "fertilizer": {
+        "en": "Incorporate 5–10 t/ha FYM before monsoon; apply basal P & K at sowing and split N in 2–3 doses.",
+        "mr": "पेरापूर्वी ५-१० टन शेणखत मिसळा; पेरणीवेळी स्फुरद व पालाश पूर्ण द्या व नत्र २-३ हप्त्यांत द्या.",
+        "hi": "बुवाई पूर्व 5–10 टन गोबर खाद मिलाएं; P व K बुवाई पर और N को किस्तों में दें।"
+      }
+    },
+    {
+      "id": "rabi",
+      "icon": "bi-snow2",
+      "months": { "en": "October – March", "mr": "ऑक्टोबर – मार्च", "hi": "अक्टूबर – मार्च" },
+      "title": { "en": "Rabi Season (Winter)", "mr": "रब्बी हंगाम (हिवाळा)", "hi": "रबी मौसम (सर्दी)" },
+      "summary": {
+        "en": "Cool temperatures, low pest pressure, and residual soil moisture make Rabi ideal for wheat, onion, gram, and grapes.",
+        "mr": "थंड हवामान व कमी कीड-रोगांमुळे गहू, कांदा, हरभरा व द्राक्षांसाठी रब्बी हंगाम अत्यंत लाभदायक आहे.",
+        "hi": "ठंडा मौसम और कम कीट प्रकोप के कारण गेहूं, प्याज, चना और अंगूर के लिए सर्वोत्तम मौसम।"
+      },
+      "recommendedCrops": [
+        { "en": "Wheat", "mr": "गहू", "hi": "गेहूं" },
+        { "en": "Rabi Onion", "mr": "रब्बी कांदा", "hi": "रबी प्याज" },
+        { "en": "Grapes", "mr": "द्राक्षे", "hi": "अंगूर" },
+        { "en": "Chickpea (Gram)", "mr": "हरभरा", "hi": "चना" }
+      ],
+      "soilPrep": {
+        "en": "Conserve residual monsoon moisture using shallow harrowing and plank leveling immediately after Kharif harvest.",
+        "mr": "खरीप काढणीनंतर लगेच उथळ कुळवणी करून जमिनीतील ओलावा टिकवून ठेवा.",
+        "hi": "खरीफ कटाई के तुरंत बाद हल्की जुताई कर मिट्टी की नमी सुरक्षित रखें।"
+      },
+      "irrigation": {
+        "en": "Schedule drip/sprinkler irrigation at CRI, flowering, and grain filling. Avoid waterlogging during cold mornings.",
+        "mr": "मुकुट मुळे, फुलोरा व दाणे भरताना नियमित ठिबक किंवा तुषार सिंचन करा.",
+        "hi": "CRI, फूल और दाना भराव अवस्था में ड्रिप/स्प्रिंकलर सिंचाई करें।"
+      },
+      "fertilizer": {
+        "en": "Pair seed treatment (Rhizobium/Azotobacter) with balanced NPK and zinc/boron foliar boost.",
+        "mr": "रायझोबियम/अ‍ॅझोटोबॅक्टर बीजप्रक्रियेसोबत संतुलित एनपीके व सूक्ष्म अन्नद्रव्य फवारणी करा.",
+        "hi": "जैव उर्वरक बीज उपचार के साथ संतुलित एनपीके व सूक्ष्म पोषक छिड़काव करें।"
+      }
+    },
+    {
+      "id": "zaid",
+      "icon": "bi-brightness-high",
+      "months": { "en": "March – June", "mr": "मार्च – जून", "hi": "मार्च – जून" },
+      "title": { "en": "Zaid Season (Summer)", "mr": "उन्हाळी (जायद) हंगाम", "hi": "जायद मौसम (गर्मी)" },
+      "summary": {
+        "en": "Short warm cycle suited for fast-maturing vegetables, gourds, watermelon, and irrigated fodder where water is assured.",
+        "mr": "पाण्याची खात्री असलेल्या ठिकाणी भाजीपाला, टोमॅटो, कलिंगड व चारा पिकांसाठी उन्हाळी हंगाम योग्य.",
+        "hi": "सिंचाई सुविधा वाले क्षेत्रों में सब्जी, टमाटर, तरबूज और हरे चारे के लिए उपयुक्त गर्म मौसम।"
+      },
+      "recommendedCrops": [
+        { "en": "Tomato", "mr": "टोमॅटो", "hi": "टमाटर" },
+        { "en": "Watermelon", "mr": "कलिंगड", "hi": "तरबूज" },
+        { "en": "Groundnut (Summer)", "mr": "उन्हाळी भुईमूग", "hi": "गर्मी की मूंगफली" },
+        { "en": "Cucumber", "mr": "काकडी", "hi": "खीरा" }
+      ],
+      "soilPrep": {
+        "en": "Add well-decomposed compost and use silver-black plastic or organic straw mulching to reduce heat evaporation.",
+        "mr": "चांगले कुजलेले कंपोस्ट खत घाला व बाष्पीभवन कमी करण्यासाठी मल्चिंग पेपर किंवा पाचटाचे आच्छादन करा.",
+        "hi": "अच्छी सड़ी कंपोस्ट मिलाएं और नमी बचाने के लिए मल्चिंग करें।"
+      },
+      "irrigation": {
+        "en": "Irrigate strictly during early morning or evening via drip lines to keep root zones cool.",
+        "mr": "मुळांजवळ थंडावा ठेवण्यासाठी सकाळी किंवा संध्याकाळीच ठिबक सिंचन करा.",
+        "hi": "जड़ क्षेत्र को ठंडा रखने हेतु सुबह या शाम के समय ही ड्रिप सिंचाई करें।"
+      },
+      "fertilizer": {
+        "en": "Apply light, frequent water-soluble NPK through drip; avoid heavy urea doses during peak heat.",
+        "mr": "ठिबकद्वारे विद्राव्य खते थोड्या-थोड्या अंतराने द्या; कडक उन्हात अतिरिक्त युरिया टाळा.",
+        "hi": "ड्रिप से हल्की मात्रा में घुलनशील उर्वरक दें; तेज गर्मी में भारी यूरिया से बचें।"
+      }
+    }
+  ],
+  "calendar": [
+    { "m": { "en": "Jan", "mr": "जानेवारी", "hi": "जनवरी" }, "season": "rabi", "task": { "en": "Wheat grain-filling irrigation; monitor grape downy/powdery mildew.", "mr": "गव्हाला दाणे भरण्याचे पाणी; द्राक्ष बागेत भुरी रोगावर नियंत्रण.", "hi": "गेहूं में दाना भराव सिंचाई; अंगूर में फफूंद निगरानी।" } },
+    { "m": { "en": "Feb", "mr": "फेब्रुवारी", "hi": "फ़रवरी" }, "season": "rabi", "task": { "en": "Harvest early gram & prepare nurseries for summer vegetables.", "mr": "लवकर येणाऱ्या हरभऱ्याची काढणी व उन्हाळी भाजीपाला रोपवाटिका.", "hi": "चने की कटाई और गर्मी की सब्जियों की नर्सरी तैयारी।" } },
+    { "m": { "en": "Mar", "mr": "मार्च", "hi": "मार्च" }, "season": "zaid", "task": { "en": "Harvest wheat & onion; cure bulbs in shade before chawl storage.", "mr": "गहू व कांदा काढणी; कांदा सावलीत सुकवून चाळीत साठवण.", "hi": "गेहूं व प्याज कटाई; भंडारण से पहले छांव में सुखाएं।" } },
+    { "m": { "en": "Apr", "mr": "एप्रिल", "hi": "अप्रैल" }, "season": "zaid", "task": { "en": "Deep summer ploughing & solarization; April grape foundation pruning.", "mr": "उन्हाळी खोल नांगरट; द्राक्षाची एप्रिल (खरड) छाटणी.", "hi": "गर्मी में गहरी जुताई; अंगूर की आधार छंटाई।" } },
+    { "m": { "en": "May", "mr": "मे", "hi": "मई" }, "season": "zaid", "task": { "en": "Soil testing, FYM incorporation, clean bunds & buy certified seeds.", "mr": "माती परीक्षण, शेणखत मिसळणे व प्रमाणित बियाण्यांची खरेदी.", "hi": "मृदा परीक्षण, गोबर खाद मिलाना व प्रमाणित बीज खरीद।" } },
+    { "m": { "en": "Jun", "mr": "जून", "hi": "जून" }, "season": "kharif", "task": { "en": "Paddy nursery, soybean & cotton sowing after 75–100 mm rain.", "mr": "७५-१०० मिमी पावसानंतर सोयाबीन व कापूस पेरणी; भात रोपवाटिका.", "hi": "75–100 मिमी वर्षा बाद सोयाबीन, कपास बुवाई व धान नर्सरी।" } },
+    { "m": { "en": "Jul", "mr": "जुलै", "hi": "जुलाई" }, "season": "kharif", "task": { "en": "Transplant paddy; intercultivation & pheromone traps in cotton.", "mr": "भात लावणी; कापूस कोळपणी व कामगंध सापळे बसवणे.", "hi": "धान रोपाई; कपास निराई व फेरोमोन ट्रैप स्थापना।" } },
+    { "m": { "en": "Aug", "mr": "ऑगस्ट", "hi": "अगस्त" }, "season": "kharif", "task": { "en": "Top-dress nitrogen, scout for soybean girdle beetle & stem fly.", "mr": "नत्राचा दुसरा हप्ता; सोयाबीनवर चक्रीभुंगा व खोडमाशी निरीक्षण.", "hi": "नाइट्रोजन की दूसरी खुराक; सोयाबीन कीट निगरानी।" } },
+    { "m": { "en": "Sep", "mr": "सप्टेंबर", "hi": "सितंबर" }, "season": "kharif", "task": { "en": "Drain excess rain; protect cotton against pink bollworm & boll rot.", "mr": "जादा पाण्याचा निचरा; बोंडअळी व बोंडसड नियंत्रण.", "hi": "अतिरिक्त जल निकासी; गुलाबी सुंडी से बचाव।" } },
+    { "m": { "en": "Oct", "mr": "ऑक्टोबर", "hi": "अक्टूबर" }, "season": "rabi", "task": { "en": "Harvest soybean & early paddy; October fruit pruning in grapes.", "mr": "सोयाबीन काढणी; द्राक्षाची ऑक्टोबर (गोडी बहार) छाटणी.", "hi": "सोयाबीन कटाई; अंगूर की फल छंटाई।" } },
+    { "m": { "en": "Nov", "mr": "नोव्हेंबर", "hi": "नवंबर" }, "season": "rabi", "task": { "en": "Sow Rabi wheat & chickpea; prepare raised onion nurseries.", "mr": "रब्बी गहू व हरभरा पेरणी; कांदा रोपवाटिका तयारी.", "hi": "रबी गेहूं व चना बुवाई; प्याज नर्सरी तैयार करें।" } },
+    { "m": { "en": "Dec", "mr": "डिसेंबर", "hi": "दिसंबर" }, "season": "rabi", "task": { "en": "CRI irrigation in wheat, Rabi onion transplanting & frost watch.", "mr": "गव्हाला मुकुट मुळे पाणी; रब्बी कांदा लागवड व थंडीपासून संरक्षण.", "hi": "गेहूं CRI सिंचाई; प्याज रोपाई और पाले से सुरक्षा।" } }
+  ]
+}

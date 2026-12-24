@@ -1,0 +1,121 @@
+{
+  "isSampleData": true,
+  "lastUpdated": "2026-12-23",
+  "disclaimer": {
+    "en": "Illustrative sample mandi prices and trends for educational demonstration — not verified live APMC rates.",
+    "mr": "हे केवळ शैक्षणिक माहितीसाठी नमुना बाजारभाव आहेत — अधिकृत थेट APMC दर नाहीत.",
+    "hi": "ये केवल प्रदर्शन हेतु नमूना मंडी भाव हैं — सत्यापित लाइव APMC दर नहीं हैं।"
+  },
+  "prices": [
+    {
+      "id": "p-onion",
+      "cropId": "onion",
+      "category": "vegetables",
+      "market": { "en": "Lasalgaon (Nashik)", "mr": "लासलगाव (नाशिक)", "hi": "लासलगांव (नासिक)" },
+      "minPrice": 1850,
+      "maxPrice": 2650,
+      "modalPrice": 2280,
+      "msp": null,
+      "changePct": 4.6
+    },
+    {
+      "id": "p-soybean",
+      "cropId": "soybean",
+      "category": "oilseeds",
+      "market": { "en": "Akola", "mr": "अकोला", "hi": "अकोला" },
+      "minPrice": 4450,
+      "maxPrice": 4980,
+      "modalPrice": 4760,
+      "msp": 4892,
+      "changePct": -1.4
+    },
+    {
+      "id": "p-cotton",
+      "cropId": "cotton",
+      "category": "cash",
+      "market": { "en": "Nagpur", "mr": "नागपूर", "hi": "नागपुर" },
+      "minPrice": 6950,
+      "maxPrice": 7450,
+      "modalPrice": 7220,
+      "msp": 7121,
+      "changePct": 2.1
+    },
+    {
+      "id": "p-wheat",
+      "cropId": "wheat",
+      "category": "cereals",
+      "market": { "en": "Pune", "mr": "पुणे", "hi": "पुणे" },
+      "minPrice": 2620,
+      "maxPrice": 3100,
+      "modalPrice": 2860,
+      "msp": 2425,
+      "changePct": 1.8
+    },
+    {
+      "id": "p-rice",
+      "cropId": "rice",
+      "category": "cereals",
+      "market": { "en": "Kolhapur", "mr": "कोल्हापूर", "hi": "कोल्हापुर" },
+      "minPrice": 3250,
+      "maxPrice": 4120,
+      "modalPrice": 3690,
+      "msp": 2300,
+      "changePct": 0.9
+    },
+    {
+      "id": "p-tomato",
+      "cropId": "tomato",
+      "category": "vegetables",
+      "market": { "en": "Narayangaon (Pune)", "mr": "नारायणगाव (पुणे)", "hi": "नारायणगांव (पुणे)" },
+      "minPrice": 1150,
+      "maxPrice": 1820,
+      "modalPrice": 1480,
+      "msp": null,
+      "changePct": -3.8
+    },
+    {
+      "id": "p-grapes",
+      "cropId": "grapes",
+      "category": "fruits",
+      "market": { "en": "Pimpalgaon (Nashik)", "mr": "पिंपळगाव (नाशिक)", "hi": "पिंपलगांव (नासिक)" },
+      "minPrice": 5600,
+      "maxPrice": 8200,
+      "modalPrice": 6900,
+      "msp": null,
+      "changePct": 5.2
+    },
+    {
+      "id": "p-sugarcane",
+      "cropId": "sugarcane",
+      "category": "cash",
+      "market": { "en": "Sangli", "mr": "सांगली", "hi": "सांगली" },
+      "minPrice": 315,
+      "maxPrice": 355,
+      "modalPrice": 340,
+      "msp": 340,
+      "changePct": 0.0
+    }
+  ],
+  "monthlyTrends": {
+    "labels": {
+      "en": ["Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+      "mr": ["जुलै", "ऑगस्ट", "सप्टें", "ऑक्टो", "नोव्हें", "डिसें"],
+      "hi": ["जुलाई", "अगस्त", "सितं", "अक्टू", "नवं", "दिसं"]
+    },
+    "series": {
+      "onion": [1650, 1890, 2120, 2410, 2180, 2280],
+      "soybean": [4580, 4690, 4820, 4910, 4830, 4760],
+      "cotton": [6850, 6920, 7080, 7010, 7075, 7220],
+      "wheat": [2590, 2630, 2680, 2740, 2810, 2860]
+    }
+  },
+  "marketComparison": {
+    "crop": "onion",
+    "labels": {
+      "en": ["Lasalgaon", "Pune", "Solapur", "Nagpur", "Kolhapur"],
+      "mr": ["लासलगाव", "पुणे", "सोलापूर", "नागपूर", "कोल्हापूर"],
+      "hi": ["लासलगांव", "पुणे", "सोलापुर", "नागपुर", "कोल्हापुर"]
+    },
+    "values": [2280, 2420, 2150, 2360, 2310]
+  }
+}

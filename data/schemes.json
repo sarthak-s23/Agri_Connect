@@ -1,0 +1,196 @@
+{
+  "schemes": [
+    {
+      "id": "pm-kisan",
+      "category": "income",
+      "level": "central",
+      "officialUrl": "https://pmkisan.gov.in/",
+      "benefit": { "en": "₹6,000 / year", "mr": "₹६,००० / वर्ष", "hi": "₹6,000 / वर्ष" },
+      "title": {
+        "en": "PM-KISAN Samman Nidhi",
+        "mr": "पीएम-किसान सन्मान निधी योजना",
+        "hi": "पीएम-किसान सम्मान निधि योजना"
+      },
+      "description": {
+        "en": "Direct income support of ₹6,000 per year transferred in three equal ₹2,000 installments directly into eligible landholding farmers' bank accounts via DBT.",
+        "mr": "पात्र शेतकरी कुटुंबांना दरवर्षी ₹६,००० चे थेट आर्थिक सहाय्य तीन हप्त्यांत (प्रत्येकी ₹२,०००) थेट बँक खात्यात (DBT) जमा केले जाते.",
+        "hi": "पात्र किसान परिवारों को प्रति वर्ष ₹6,000 की सीधी आर्थिक सहायता तीन बराबर किस्तों (₹2,000 प्रत्येक) में डीबीटी के माध्यम से दी जाती है।"
+      },
+      "eligibility": {
+        "en": "Small, marginal, and eligible landholding farmer families across India with updated e-KYC and Aadhaar-seeded bank account.",
+        "mr": "ई-केवायसी व आधार संलग्न बँक खाते असलेली पात्र जमीनधारक शेतकरी कुटुंबे.",
+        "hi": "ई-केवाईसी और आधार से जुड़े बैंक खाते वाले पात्र भूमिधारक किसान परिवार।"
+      },
+      "documents": {
+        "en": ["Aadhaar Card", "7/12 Extract & 8A Land Record", "Bank Passbook (Aadhaar seeded)", "Active Mobile Number"],
+        "mr": ["आधार कार्ड", "७/१२ उतारा व ८अ खाते उतारा", "आधार संलग्न बँक पासबुक", "सक्रिय मोबाईल क्रमांक"],
+        "hi": ["आधार कार्ड", "भूमि अभिलेख (खतौनी/7/12)", "आधार लिंक्ड बैंक पासबुक", "सक्रिय मोबाइल नंबर"]
+      },
+      "howToApply": {
+        "en": "Register online at pmkisan.gov.in under 'New Farmer Registration', complete OTP/biometric e-KYC, or visit nearest CSC / Talathi office.",
+        "mr": "pmkisan.gov.in वर 'New Farmer Registration' करा, ई-केवायसी पूर्ण करा किंवा जवळच्या सीएससी केंद्राशी संपर्क साधा.",
+        "hi": "pmkisan.gov.in पर 'New Farmer Registration' करें, ई-केवाईसी पूरी करें या नजदीकी सीएससी केंद्र जाएं।"
+      }
+    },
+    {
+      "id": "namo-shetkari",
+      "category": "income",
+      "level": "state",
+      "officialUrl": "https://mahadbt.maharashtra.gov.in/",
+      "benefit": { "en": "+₹6,000 / year (State)", "mr": "+₹६,००० / वर्ष (राज्य)", "hi": "+₹6,000 / वर्ष (राज्य)" },
+      "title": {
+        "en": "Namo Shetkari Mahasanman Nidhi",
+        "mr": "नमो शेतकरी महासन्मान निधी योजना",
+        "hi": "नमो शेतकरी महासम्मान निधि योजना"
+      },
+      "description": {
+        "en": "Maharashtra Government top-up scheme providing an additional ₹6,000 annually to PM-KISAN beneficiary farmers in the state.",
+        "mr": "महाराष्ट्र शासनामार्फत पीएम-किसान लाभार्थी शेतकऱ्यांना अतिरिक्त ₹६,००० वार्षिक आर्थिक मदत देणारी योजना.",
+        "hi": "महाराष्ट्र सरकार द्वारा पीएम-किसान लाभार्थी किसानों को प्रति वर्ष अतिरिक्त ₹6,000 की सहायता।"
+      },
+      "eligibility": {
+        "en": "Active PM-KISAN beneficiaries domiciled in Maharashtra with verified land records and Aadhaar-linked bank accounts.",
+        "mr": "महाराष्ट्रातील सक्रिय पीएम-किसान लाभार्थी शेतकरी ज्यांचे ई-केवायसी व जमीन पडताळणी पूर्ण आहे.",
+        "hi": "महाराष्ट्र के सक्रिय पीएम-किसान लाभार्थी किसान जिनकी ई-केवाईसी व भूमि सत्यापन पूर्ण हो।"
+      },
+      "documents": {
+        "en": ["PM-KISAN Registration ID", "Aadhaar Card", "Land Record (7/12)", "DBT-enabled Bank Account"],
+        "mr": ["पीएम-किसान नोंदणी क्रमांक", "आधार कार्ड", "७/१२ उतारा", "डीबीटी संलग्न बँक खाते"],
+        "hi": ["पीएम-किसान पंजीकरण आईडी", "आधार कार्ड", "भूमि अभिलेख (7/12)", "डीबीटी बैंक खाता"]
+      },
+      "howToApply": {
+        "en": "Eligible PM-KISAN beneficiaries are enrolled automatically after state verification; status can be checked on the official portal.",
+        "mr": "पात्र पीएम-किसान लाभार्थ्यांची राज्यस्तरीय पडताळणीनंतर नोंदणी होते; अधिकृत पोर्टलवर स्थिती तपासा.",
+        "hi": "पात्र पीएम-किसान लाभार्थियों का राज्य सत्यापन के बाद स्वतः नामांकन होता है।"
+      }
+    },
+    {
+      "id": "pmfby",
+      "category": "insurance",
+      "level": "central",
+      "officialUrl": "https://pmfby.gov.in/",
+      "benefit": { "en": "Low Premium Crop Cover", "mr": "कमी हप्त्यात पीक विमा", "hi": "कम प्रीमियम फसल बीमा" },
+      "title": {
+        "en": "Pradhan Mantri Fasal Bima Yojana",
+        "mr": "प्रधानमंत्री पीक विमा योजना (PMFBY)",
+        "hi": "प्रधानमंत्री फसल बीमा योजना (PMFBY)"
+      },
+      "description": {
+        "en": "Comprehensive crop insurance protecting farmers against natural calamities, drought, floods, pests, and post-harvest losses.",
+        "mr": "अतिवृष्टी, दुष्काळ, गारपीट, कीड-रोग व काढणीनंतरच्या नुकसानीपासून पिकांना संरक्षण देणारी विमा योजना.",
+        "hi": "सूखा, बाढ़, ओलावृष्टि, कीट-रोग और कटाई के बाद के नुकसान से किसानों को सुरक्षा देने वाली फसल बीमा योजना।"
+      },
+      "eligibility": {
+        "en": "All farmers (loanee and non-loanee, including tenant farmers) cultivating notified crops in notified areas.",
+        "mr": "अधिसूचित क्षेत्रातील अधिसूचित पिके घेणारे कर्जदार, बिगर-कर्जदार व भाडेतत्त्वावरील शेतकरी.",
+        "hi": "अधिसूचित क्षेत्रों में अधिसूचित फसल उगाने वाले सभी ऋणी व गैर-ऋणी किसान।"
+      },
+      "documents": {
+        "en": ["Aadhaar Card", "7/12 & Crop Sowing Declaration", "Bank Account Details", "Tenancy Agreement (if applicable)"],
+        "mr": ["आधार कार्ड", "७/१२ उतारा व पीक पेरा घोषणापत्र", "बँक खाते तपशील", "भाडेकरार (लागू असल्यास)"],
+        "hi": ["आधार कार्ड", "भूमि अभिलेख व बुवाई प्रमाणपत्र", "बैंक खाता विवरण", "बटाईदार करार (यदि लागू)"]
+      },
+      "howToApply": {
+        "en": "Enroll before seasonal cut-off dates via pmfby.gov.in, your bank branch, or nearest CSC center.",
+        "mr": "अंतिम मुदतीपूर्वी pmfby.gov.in पोर्टल, बँक शाखा किंवा सीएससी केंद्रावर अर्ज करा.",
+        "hi": "निर्धारित अंतिम तिथि से पूर्व pmfby.gov.in, बैंक शाखा या सीएससी केंद्र पर आवेदन करें।"
+      }
+    },
+    {
+      "id": "soil-health",
+      "category": "advisory",
+      "level": "central",
+      "officialUrl": "https://soilhealth.dac.gov.in/",
+      "benefit": { "en": "Free Soil Testing Report", "mr": "मोफत माती परीक्षण अहवाल", "hi": "निःशुल्क मृदा परीक्षण रिपोर्ट" },
+      "title": {
+        "en": "Soil Health Card Scheme",
+        "mr": "मृदा आरोग्य पत्रिका योजना",
+        "hi": "मृदा स्वास्थ्य कार्ड योजना"
+      },
+      "description": {
+        "en": "Provides farmers with soil nutrient status across 12 parameters (N, P, K, pH, EC, micronutrients) plus crop-specific fertilizer recommendations.",
+        "mr": "जमिनीतील १२ अन्नद्रव्यांची (नत्र, स्फुरद, पालाश, सामू व सूक्ष्म अन्नद्रव्ये) माहिती आणि पिकानुसार खत मात्रा शिफारशी देते.",
+        "hi": "मिट्टी के 12 पोषक तत्वों (एन, पी, के, पीएच एवं सूक्ष्म तत्व) की स्थिति व फसल आधारित उर्वरक सलाह प्रदान करती है।"
+      },
+      "eligibility": {
+        "en": "All farmers owning or cultivating agricultural land across India.",
+        "mr": "देशातील सर्व जमीनधारक व शेती करणारे शेतकरी पात्र.",
+        "hi": "भारत के सभी कृषि भूमि धारक किसान पात्र हैं।"
+      },
+      "documents": {
+        "en": ["Aadhaar Card", "Land Survey / 7/12 Number", "Soil Sample from Plot", "Mobile Number"],
+        "mr": ["आधार कार्ड", "गट क्रमांक / ७/१२ उतारा", "शेतातील मातीचा नमुना", "मोबाईल क्रमांक"],
+        "hi": ["आधार कार्ड", "भूमि खसरा/7/12 संख्या", "खेत से मिट्टी का नमूना", "मोबाइल नंबर"]
+      },
+      "howToApply": {
+        "en": "Submit a representative soil sample at the nearest Krishi Vigyan Kendra (KVK) or district soil testing lab and track on soilhealth.dac.gov.in.",
+        "mr": "जवळच्या कृषी विज्ञान केंद्रात किंवा माती परीक्षण प्रयोगशाळेत नमुना जमा करा व पोर्टलवर अहवाल पहा.",
+        "hi": "नजदीकी कृषि विज्ञान केंद्र (KVK) या मृदा प्रयोगशाला में नमूना जमा करें।"
+      }
+    },
+    {
+      "id": "pm-kusum",
+      "category": "energy",
+      "level": "central",
+      "officialUrl": "https://pmkusum.mnre.gov.in/",
+      "benefit": { "en": "Up to 60–90% Solar Subsidy", "mr": "सौर पंपावर ६०–९०% अनुदान", "hi": "सोलर पंप पर 60–90% सब्सिडी" },
+      "title": {
+        "en": "PM-KUSUM Solar Pump Scheme",
+        "mr": "पीएम-कुसुम सौर कृषी पंप योजना",
+        "hi": "पीएम-कुसुम सोलर पंप योजना"
+      },
+      "description": {
+        "en": "Supports installation of standalone solar agricultural water pumps to eliminate diesel costs and assure reliable daytime irrigation.",
+        "mr": "डिझेल खर्च कमी करून दिवसा विश्वासार्ह सिंचनासाठी सौर कृषी पंप बसवण्यासाठी मोठे अनुदान देते.",
+        "hi": "डीजल खर्च घटाकर दिन में भरोसेमंद सिंचाई हेतु सोलर कृषि पंप लगाने पर भारी सब्सिडी।"
+      },
+      "eligibility": {
+        "en": "Individual farmers, farmer groups, and cooperatives with assured water source (well/borewell/pond).",
+        "mr": "विहीर, बोअरवेल किंवा शेततळे असा पाण्याचा स्रोत असणारे वैयक्तिक शेतकरी व गट.",
+        "hi": "सुनिश्चित जल स्रोत (कुआं/बोरवेल/तालाब) वाले किसान व किसान समूह।"
+      },
+      "documents": {
+        "en": ["Aadhaar Card", "7/12 & Water Source Proof", "Passport Photograph", "Bank Passbook Copy"],
+        "mr": ["आधार कार्ड", "७/१२ उतारा व पाण्याच्या स्रोताचा पुरावा", "पासपोर्ट फोटो", "बँक पासबुक प्रत"],
+        "hi": ["आधार कार्ड", "भूमि अभिलेख व जल स्रोत प्रमाण", "फोटो", "बैंक पासबुक प्रति"]
+      },
+      "howToApply": {
+        "en": "Apply online through Mahaurja / state nodal portal linked from pmkusum.mnre.gov.in.",
+        "mr": "pmkusum.mnre.gov.in किंवा महाऊर्जाच्या अधिकृत पोर्टलवरून ऑनलाइन अर्ज करा.",
+        "hi": "pmkusum.mnre.gov.in या राज्य नोडल एजेंसी पोर्टल से ऑनलाइन आवेदन करें।"
+      }
+    },
+    {
+      "id": "kcc",
+      "category": "credit",
+      "level": "central",
+      "officialUrl": "https://www.myscheme.gov.in/schemes/kcc",
+      "benefit": { "en": "Crop Loan @ 4% Effective*", "mr": "४% प्रभावी व्याजदराने पीक कर्ज*", "hi": "4% प्रभावी ब्याज पर फसल ऋण*" },
+      "title": {
+        "en": "Kisan Credit Card (KCC)",
+        "mr": "किसान क्रेडिट कार्ड (KCC)",
+        "hi": "किसान क्रेडिट कार्ड (KCC)"
+      },
+      "description": {
+        "en": "Affordable short-term working capital for seeds, fertilizers, pesticides, and allied dairy/poultry activities with prompt-repayment interest subvention.",
+        "mr": "बियाणे, खते, कीटकनाशके व पूरक व्यवसायांसाठी कमी व्याजदराचे सुलभ पीक कर्ज उपलब्ध करून देते.",
+        "hi": "बीज, खाद, कीटनाशक और पशुपालन कार्यों के लिए सस्ती ब्याज दर पर कार्यशील पूंजी ऋण।"
+      },
+      "eligibility": {
+        "en": "Owner cultivators, tenant farmers, oral lessees, SHGs, and JLGs engaged in agriculture or allied sectors.",
+        "mr": "सर्व जमीनधारक, भाडेतत्त्वावरील शेतकरी, बचत गट व पशुपालक.",
+        "hi": "सभी कृषक, बटाईदार, स्वयं सहायता समूह और पशुपालक किसान।"
+      },
+      "documents": {
+        "en": ["Completed KCC Application", "Aadhaar & PAN Card", "Land Records (7/12)", "Passport Photos"],
+        "mr": ["भरलेला केसीसी अर्ज", "आधार व पॅन कार्ड", "७/१२ व ८अ उतारा", "पासपोर्ट फोटो"],
+        "hi": ["भरा हुआ केसीसी आवेदन", "आधार व पैन कार्ड", "भूमि अभिलेख", "पासपोर्ट फोटो"]
+      },
+      "howToApply": {
+        "en": "Submit application at any cooperative, regional rural, or public-sector bank branch (or via myscheme.gov.in guidance).",
+        "mr": "जवळच्या सहकारी, ग्रामीण किंवा राष्ट्रीयीकृत बँक शाखेत अर्ज सादर करा.",
+        "hi": "नजदीकी सहकारी, क्षेत्रीय ग्रामीण या सरकारी बैंक शाखा में आवेदन जमा करें।"
+      }
+    }
+  ]
+}

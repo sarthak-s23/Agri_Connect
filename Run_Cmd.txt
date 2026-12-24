@@ -1,0 +1,2 @@
+cd "c:\Users\CARE SYSTEM\Desktop\New folder"
+python -m http.server 8080

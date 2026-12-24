@@ -1,0 +1,468 @@
+{
+  "crops": [
+    {
+      "id": "rice",
+      "category": "cereals",
+      "season": "kharif",
+      "image": "assets/images/crop-rice.jpg",
+      "durationDays": "120-140",
+      "waterNeed": "high",
+      "productionMt": 135,
+      "featured": true,
+      "name": { "en": "Paddy (Rice)", "mr": "भात (तांदूळ)", "hi": "धान (चावल)" },
+      "scientificName": "Oryza sativa",
+      "shortDesc": {
+        "en": "Staple monsoon cereal widely cultivated across Konkan, Kolhapur, and East Vidarbha.",
+        "mr": "कोकण, कोल्हापूर आणि पूर्व विदर्भात मोठ्या प्रमाणावर घेतले जाणारे मुख्य खरीप पीक.",
+        "hi": "कोंकण, कोल्हापुर और पूर्वी विदर्भ में व्यापक रूप से उगाई जाने वाली प्रमुख खरीफ फसल।"
+      },
+      "description": {
+        "en": "Paddy thrives in warm, humid monsoon conditions with standing water during key vegetative phases. SRI (System of Rice Intensification) improves yields while saving seed and water.",
+        "mr": "भात पिकाला उष्ण व दमट हवामान आणि वाढीच्या काळात नियंत्रित पाण्याची आवश्यकता असते. श्री (SRI) पद्धतीमुळे बियाणे व पाण्याची बचत होऊन उत्पादन वाढते.",
+        "hi": "धान गर्म और आर्द्र मानसून जलवायु में अच्छा बढ़ता है। श्री (SRI) विधि से बीज और पानी की बचत के साथ बेहतर उपज मिलती है।"
+      },
+      "soil": {
+        "en": "Clayey to loamy soil with strong water retention; pH 5.5–6.5.",
+        "mr": "पाणी धरून ठेवणारी चिकणमाती ते मध्यम काळी जमीन; सामू ५.५ ते ६.५.",
+        "hi": "जल धारण करने वाली दोमट या चिकनी मिट्टी; पीएच 5.5–6.5।"
+      },
+      "climate": {
+        "en": "22–32°C temperature, 1000–2000 mm annual rainfall, high humidity.",
+        "mr": "२२ ते ३२°C तापमान, १००० ते २००० मिमी पाऊस, दमट हवामान.",
+        "hi": "22–32°C तापमान, 1000–2000 मिमी वर्षा और उच्च आर्द्रता।"
+      },
+      "sowing": {
+        "en": "Nursery sowing in early June; transplanting at 21–25 days (June–July).",
+        "mr": "जूनच्या पहिल्या आठवड्यात रोपवाटिका; २१ ते २५ दिवसांनी जून-जुलैमध्ये लावणी.",
+        "hi": "जून के प्रारंभ में नर्सरी बुवाई; 21–25 दिन बाद जून-जुलाई में रोपाई।"
+      },
+      "irrigation": {
+        "en": "Maintain 2–5 cm water depth during tillering and panicle initiation; drain 10 days before harvest.",
+        "mr": "फुटवे येताना व ओंब्या बाहेर पडताना २ ते ५ सेमी पाणी ठेवा; कापणीपूर्वी १० दिवस पाणी बंद करा.",
+        "hi": "कल्ले फूटने और बाली निकलने पर 2–5 सेमी पानी रखें; कटाई से 10 दिन पहले पानी बंद करें।"
+      },
+      "fertilizer": {
+        "en": "NPK 100:50:50 kg/ha plus 10 tonnes FYM; split nitrogen across basal, tillering, and panicle stages.",
+        "mr": "१००:५०:५० किलो नत्र:स्फुरद:पालाश प्रति हेक्टरी व १० टन शेणखत; नत्र तीन टप्प्यांत द्या.",
+        "hi": "100:50:50 किग्रा/हेक्टेयर एनपीके एवं 10 टन गोबर खाद; नाइट्रोजन को तीन किस्तों में दें।"
+      },
+      "pests": {
+        "en": "Stem borer, Brown plant hopper (BPH), Leaf blast. Use pheromone traps, balanced N, and timely monitoring.",
+        "mr": "खोडकीड, तुडतुडे व करपा रोग. कामगंध सापळे वापरा आणि नत्र खतांचा समतोल राखा.",
+        "hi": "तना छेदक, भूरा फुदका व झुलसा रोग। फेरोमोन ट्रैप लगाएं और संतुलित नाइट्रोजन दें।"
+      },
+      "harvesting": {
+        "en": "Harvest when 80–85% grains turn golden yellow (around 20% moisture). Sun-dry to 12–14% moisture for storage.",
+        "mr": "८०-८५% दाणे सोनेरी पिवळे झाल्यावर कापणी करा. साठवणुकीसाठी दाण्यातील ओलावा १२-१४% ठेवा.",
+        "hi": "जब 80–85% दाने सुनहरे पीले हो जाएं तब कटाई करें। भंडारण से पहले नमी 12–14% तक सुखाएं।"
+      },
+      "yield": { "en": "40–55 q/ha", "mr": "४०–५५ क्विं/हे.", "hi": "40–55 क्विं/हे." }
+    },
+    {
+      "id": "wheat",
+      "category": "cereals",
+      "season": "rabi",
+      "image": "assets/images/crop-wheat.jpg",
+      "durationDays": "110-125",
+      "waterNeed": "medium",
+      "productionMt": 112,
+      "featured": true,
+      "name": { "en": "Wheat", "mr": "गहू", "hi": "गेहूं" },
+      "scientificName": "Triticum aestivum",
+      "shortDesc": {
+        "en": "Primary winter cereal delivering dependable grain yield under cool, sunny weather.",
+        "mr": "थंड व कोरड्या रब्बी हवामानात चांगले उत्पादन देणारे प्रमुख तृणधान्य पीक.",
+        "hi": "ठंडे और शुष्क रबी मौसम में भरोसेमंद उपज देने वाली प्रमुख अनाज फसल।"
+      },
+      "description": {
+        "en": "Wheat performs best in Maharashtra during cool November–February winters with well-drained loamy soils and timely irrigation at crown root initiation (CRI) and grain filling.",
+        "mr": "नोव्हेंबर ते फेब्रुवारी या थंड कालावधीत मध्यम ते भारी, निचऱ्याच्या जमिनीत गहू उत्तम येतो. मुकुट मुळे फुटणे व दाणे भरण्याच्या काळात पाणी अत्यंत महत्त्वाचे असते.",
+        "hi": "नवंबर से फरवरी के ठंडे मौसम में अच्छी जल निकासी वाली दोमट मिट्टी में गेहूं उत्कृष्ट उपज देता है। ताज जड़ (CRI) और दाना भराव अवस्था में सिंचाई महत्वपूर्ण है।"
+      },
+      "soil": {
+        "en": "Well-drained clay loam or deep black soil; pH 6.0–7.5.",
+        "mr": "उत्तम निचऱ्याची भारी काळी किंवा दोमट जमीन; सामू ६.० ते ७.५.",
+        "hi": "अच्छी जल निकासी वाली दोमट या गहरी काली मिट्टी; पीएच 6.0–7.5।"
+      },
+      "climate": {
+        "en": "Cool growing season 10–24°C; dry sunny maturity stage.",
+        "mr": "वाढीसाठी १० ते २४°C थंड तापमान; पक्वतेसाठी कोरडे व सूर्यप्रकाशित हवामान.",
+        "hi": "बढ़वार के लिए 10–24°C ठंडा मौसम; पकने के समय शुष्क धूप।"
+      },
+      "sowing": {
+        "en": "Optimal window: 1 November – 20 November with 20–22.5 cm row spacing.",
+        "mr": "पेरणीची उत्तम वेळ: १ नोव्हेंबर ते २० नोव्हेंबर; दोन ओळींत २० ते २२.५ सेमी अंतर.",
+        "hi": "बुवाई का सर्वोत्तम समय: 1 से 20 नवंबर; कतार दूरी 20–22.5 सेमी।"
+      },
+      "irrigation": {
+        "en": "5–6 irrigations at CRI (21 DAS), tillering, jointing, flowering, milking, and dough stage.",
+        "mr": "मुकुट मुळे (२१ दिवस), फुटवे, कांडी, फुलोरा, चीक व दाणे भरताना ५-६ पाण्याच्या पाळ्या द्या.",
+        "hi": "CRI (21 दिन), कल्ले, गांठ, फूल, दुधिया व दाना भराव अवस्था में 5–6 सिंचाई करें।"
+      },
+      "fertilizer": {
+        "en": "NPK 120:60:40 kg/ha; apply half N and full P, K at sowing, rest N at first irrigation.",
+        "mr": "१२०:६०:४० किलो नत्र:स्फुरद:पालाश प्रति हेक्टरी; अर्धे नत्र व पूर्ण स्फुरद-पालाश पेरणीवेळी द्या.",
+        "hi": "120:60:40 किग्रा/हे. एनपीके; आधा नाइट्रोजन व पूरा P, K बुवाई के समय दें।"
+      },
+      "pests": {
+        "en": "Aphids, Rust (yellow/brown), Termites. Select rust-resistant varieties and monitor weekly.",
+        "mr": "मावा, तांबेरा रोग व वाळवी. तांबेरा प्रतिकारक वाणांची निवड करा.",
+        "hi": "माहू, रतुआ (पीला/भूरा) और दीमक। रोगरोधी किस्मों का चयन करें।"
+      },
+      "harvesting": {
+        "en": "Harvest when stalks turn golden brown and grains harden with <12% moisture.",
+        "mr": "पिकाचे दाणे कडक व सोनेरी रंगाचे झाल्यावर (ओलावा १२% खाली) कापणी करा.",
+        "hi": "डंठल सुनहरे भूरे और दाने कठोर होने पर (12% से कम नमी) कटाई करें।"
+      },
+      "yield": { "en": "35–48 q/ha", "mr": "३५–४८ क्विं/हे.", "hi": "35–48 क्विं/हे." }
+    },
+    {
+      "id": "cotton",
+      "category": "cash",
+      "season": "kharif",
+      "image": "assets/images/crop-cotton.jpg",
+      "durationDays": "150-180",
+      "waterNeed": "medium",
+      "productionMt": 32,
+      "featured": true,
+      "name": { "en": "Cotton", "mr": "कापूस", "hi": "कपास" },
+      "scientificName": "Gossypium hirsutum",
+      "shortDesc": {
+        "en": "White gold fibre crop central to Vidarbha, Marathwada, and Khandesh black-soil belts.",
+        "mr": "विदर्भ, मराठवाडा व खानदेशातील काळ्या जमिनीचे प्रमुख नगदी पीक ('पांढरे सोने').",
+        "hi": "विदर्भ, मराठवाड़ा और खानदेश की काली मिट्टी में प्रमुख नकदी फसल ('सफेद सोना')।"
+      },
+      "description": {
+        "en": "Cotton favors deep black cotton soil (Vertisols), abundant sunlight, and balanced micronutrient support. Integrated Pest Management (IPM) is crucial to curb pink bollworm.",
+        "mr": "कापूस पीक खोल काळ्या जमिनीत व भरपूर सूर्यप्रकाशात चांगले येते. शेंदरी बोंडअळी नियंत्रणासाठी एकात्मिक कीड व्यवस्थापन (IPM) अत्यंत आवश्यक आहे.",
+        "hi": "कपास गहरी काली मिट्टी और भरपूर धूप में अच्छी होती है। गुलाबी सुंडी के नियंत्रण हेतु समेकित कीट प्रबंधन (IPM) जरूरी है।"
+      },
+      "soil": {
+        "en": "Deep black cotton soil with good drainage; pH 6.0–8.0.",
+        "mr": "मध्यम ते भारी काळी, पाण्याचा निचरा होणारी जमीन; सामू ६.० ते ८.०.",
+        "hi": "अच्छी जल निकासी वाली गहरी काली मिट्टी; पीएच 6.0–8.0।"
+      },
+      "climate": {
+        "en": "21–35°C warm climate; 600–1000 mm rainfall; dry weather during boll opening.",
+        "mr": "२१ ते ३५°C उष्ण हवामान; ६०० ते १००० मिमी पाऊस; बोंडे फुटताना कोरडे हवामान.",
+        "hi": "21–35°C गर्म मौसम; 600–1000 मिमी वर्षा; टिंडे खिलते समय शुष्क हवा।"
+      },
+      "sowing": {
+        "en": "June–early July after 75–100 mm monsoon rain; avoid extended sowing beyond July.",
+        "mr": "७५-१०० मिमी पाऊस झाल्यानंतर जून ते जुलैच्या सुरुवातीस पेरणी पूर्ण करा.",
+        "hi": "75–100 मिमी मानसूनी वर्षा के बाद जून से जुलाई प्रारंभ तक बुवाई करें।"
+      },
+      "irrigation": {
+        "en": "Drip irrigation preferred; critical stages are squaring, flowering, and boll development.",
+        "mr": "ठिबक सिंचन सर्वोत्तम; पाते धरताना, फुलोरा व बोंडे वाढीच्या काळात पाणी गरजेचे.",
+        "hi": "ड्रिप सिंचाई सर्वोत्तम; कलियां, फूल और टिंडे बनते समय सिंचाई महत्वपूर्ण।"
+      },
+      "fertilizer": {
+        "en": "NPK 100:50:50 kg/ha (irrigated) with zinc and boron foliar sprays at flowering.",
+        "mr": "१००:५०:५० किलो एनपीके प्रति हेक्टरी व फुलोऱ्यात झिंक व बोरॉन फवारणी.",
+        "hi": "100:50:50 किग्रा/हे. एनपीके तथा फूल अवस्था में जिंक व बोरॉन छिड़काव।"
+      },
+      "pests": {
+        "en": "Pink bollworm, Whitefly, Thrips, Jassids. Install pheromone traps (5/ha) from 45 DAS.",
+        "mr": "शेंदरी बोंडअळी, पांढरी माशी, फुलकिडे व तुडतुडे. ४५ दिवसांनी कामगंध सापळे लावा.",
+        "hi": "गुलाबी सुंडी, सफेद मक्खी, थ्रिप्स व माहू। 45 दिन पर फेरोमोन ट्रैप लगाएं।"
+      },
+      "harvesting": {
+        "en": "Pick clean dry cotton bolls in 3–4 rounds during morning hours; store in breathable cloth bags.",
+        "mr": "स्वच्छ व पूर्ण फुटलेला कापूस ३-४ वेचणींत सकाळच्या वेळी गोळा करा.",
+        "hi": "पूरी तरह खिले सूखे टिंडों की 3–4 बार में सुबह के समय चुनाई करें।"
+      },
+      "yield": { "en": "18–26 q/ha", "mr": "१८–२६ क्विं/हे.", "hi": "18–26 क्विं/हे." }
+    },
+    {
+      "id": "sugarcane",
+      "category": "cash",
+      "season": "annual",
+      "image": "assets/images/crop-sugarcane.jpg",
+      "durationDays": "300-450",
+      "waterNeed": "high",
+      "productionMt": 445,
+      "featured": true,
+      "name": { "en": "Sugarcane", "mr": "ऊस", "hi": "गन्ना" },
+      "scientificName": "Saccharum officinarum",
+      "shortDesc": {
+        "en": "High-biomass commercial crop driving cooperative sugar belts across Western Maharashtra.",
+        "mr": "पश्चिम महाराष्ट्राच्या सहकार क्षेत्राचा कणा असणारे दीर्घकालीन नगदी पीक.",
+        "hi": "पश्चिमी महाराष्ट्र की सहकारी चीनी मिलों की रीढ़ प्रमुख दीर्घकालीन नकदी फसल।"
+      },
+      "description": {
+        "en": "Sugarcane can be planted in Adsali (July–Aug), Pre-seasonal (Oct–Nov), or Suru (Jan–Feb). Sub-surface drip fertigation cuts water usage by up to 40% while elevating sucrose recovery.",
+        "mr": "ऊसाची लागवड आडसाली (जुलै-ऑगस्ट), पूर्वहंगामी (ऑक्टो-नोव्हें) व सुरू (जाने-फेब्रु) अशा तीन हंगामांत केली जाते. ठिबक सिंचनाने ४०% पाण्याची बचत होते.",
+        "hi": "गन्ना अडसाली (जुलाई-अगस्त), पूर्व-मौसमी (अक्टू-नव) और सुरू (जन-फर) तीन मौसमों में लगाया जाता है। ड्रिप से 40% पानी बचता है।"
+      },
+      "soil": {
+        "en": "Deep, fertile, well-drained loamy soil rich in organic carbon; pH 6.5–7.8.",
+        "mr": "खोल, सुपीक व उत्तम निचऱ्याची सेंद्रिय कर्बयुक्त जमीन; सामू ६.५ ते ७.८.",
+        "hi": "गहरी, उपजाऊ और अच्छी जल निकासी वाली दोमट मिट्टी; पीएच 6.5–7.8।"
+      },
+      "climate": {
+        "en": "26–35°C during active growth; cooler dry nights boost sugar accumulation.",
+        "mr": "वाढीसाठी २६ ते ३५°C तापमान; साखर वाढण्यासाठी रात्रीचा थंडावा उपयुक्त.",
+        "hi": "वृद्धि हेतु 26–35°C; शर्करा वृद्धि के लिए ठंडी और शुष्क रातें उपयोगी।"
+      },
+      "sowing": {
+        "en": "Paired-row planting with healthy 1–2 eye bud setts; recommended spacing 4–5 ft.",
+        "mr": "पट्टा पद्धतीने १-२ डोळ्यांच्या निरोगी टिपऱ्यांची ४ ते ५ फूट अंतरावर लागवड करा.",
+        "hi": "पट्टा विधि से 1–2 आंख वाली स्वस्थ गन्ने की पोरियां 4–5 फुट दूरी पर बोएं।"
+      },
+      "irrigation": {
+        "en": "Drip irrigation daily/alternate day; maintain moisture at germination and grand growth.",
+        "mr": "ठिबक सिंचनाद्वारे नियमित ओलावा ठेवा; उगवण व मोठ्या बांधणीच्या वेळी पाणी महत्त्वाचे.",
+        "hi": "ड्रिप सिंचाई से नियमित नमी बनाए रखें; अंकुरण व मुख्य बढ़वार में जल अनिवार्य।"
+      },
+      "fertilizer": {
+        "en": "NPK 250:115:115 kg/ha (Suru) up to 400:170:170 (Adsali) with pressmud/compost.",
+        "mr": "सुरू उसासाठी २५०:११५:११५ किलो व आडसालीसाठी ४००:१७०:१७० किलो एनपीके प्रति हेक्टरी.",
+        "hi": "सुरू के लिए 250:115:115 और अडसाली के लिए 400:170:170 किग्रा/हे. एनपीके।"
+      },
+      "pests": {
+        "en": "Early shoot borer, Woolly aphid, Red rot. Treat setts before planting and retain trash mulch.",
+        "mr": "खोडकीड, लोकरी मावा व तांबडा कुज रोग. लागवडीपूर्वी बेणे प्रक्रिया आणि पाचट आच्छादन करा.",
+        "hi": "अगेती तना छेदक, ऊनी माहू व लाल सड़न। बुवाई से पहले बीज उपचार करें।"
+      },
+      "harvesting": {
+        "en": "Harvest at peak Brix (18–21%) at 10–14 months depending on planting season.",
+        "mr": "लागवड हंगामानुसार १०-१४ महिन्यांनी ब्रिक्स १८-२१% असताना तोडणी करा.",
+        "hi": "रोपाई के अनुसार 10–14 माह में 18–21% ब्रिक्स मान पर कटाई करें।"
+      },
+      "yield": { "en": "95–135 t/ha", "mr": "९५–१३५ टन/हे.", "hi": "95–135 टन/हे." }
+    },
+    {
+      "id": "soybean",
+      "category": "oilseeds",
+      "season": "kharif",
+      "image": "assets/images/crop-soybean.jpg",
+      "durationDays": "90-105",
+      "waterNeed": "low",
+      "productionMt": 13.5,
+      "featured": true,
+      "name": { "en": "Soybean", "mr": "सोयाबीन", "hi": "सोयाबीन" },
+      "scientificName": "Glycine max",
+      "shortDesc": {
+        "en": "Short-duration protein-rich oilseed fixing atmospheric nitrogen in black soils.",
+        "mr": "जमिनीत नत्र स्थिर करणारे, कमी कालावधीचे प्रथिनयुक्त प्रमुख तेलबिया पीक.",
+        "hi": "मिट्टी में नाइट्रोजन स्थिरीकरण करने वाली कम अवधि की प्रोटीनयुक्त तिलहन फसल।"
+      },
+      "description": {
+        "en": "Soybean is ideal for rainfed Kharif rotations across Marathwada and Vidarbha, leaving residual nitrogen for following Rabi crops like wheat or chickpea.",
+        "mr": "मराठवाडा व विदर्भातील कोरडवाहू शेतीसाठी सोयाबीन उत्तम असून नंतरच्या रब्बी पिकाला जमिनीत उपलब्ध नत्राचा फायदा होतो.",
+        "hi": "मराठवाड़ा और विदर्भ में वर्षा आधारित खरीफ के लिए उत्तम; यह अगली रबी फसल के लिए मिट्टी की उर्वरता बढ़ाती है।"
+      },
+      "soil": {
+        "en": "Medium to heavy black well-drained soil; pH 6.0–7.5.",
+        "mr": "मध्यम ते भारी, उत्तम निचऱ्याची काळी जमीन; सामू ६.० ते ७.५.",
+        "hi": "मध्यम से भारी अच्छी जल निकासी वाली काली मिट्टी; पीएच 6.0–7.5।"
+      },
+      "climate": {
+        "en": "22–32°C temperature; 600–900 mm well-distributed rain.",
+        "mr": "२२ ते ३२°C तापमान; ६०० ते ९०० मिमी समप्रमाणात पाऊस.",
+        "hi": "22–32°C तापमान; 600–900 मिमी संतुलित वर्षा।"
+      },
+      "sowing": {
+        "en": "15 June – 10 July on BBF (Broad Bed Furrow) layout; treat seeds with Rhizobium & PSB.",
+        "mr": "१५ जून ते १० जुलैदरम्यान बीबीएफ (रुंद वरंबा सरी) पद्धतीने पेरणी व रायझोबियम बीजप्रक्रिया करा.",
+        "hi": "15 जून से 10 जुलाई बीबीएफ विधि से बुवाई; राइजोबियम व पीएसबी से बीज उपचार करें।"
+      },
+      "irrigation": {
+        "en": "Mainly rainfed; give protective irrigation at flowering and pod-filling during dry spells.",
+        "mr": "मुख्यतः कोरडवाहू; पावसाचा खंड पडल्यास फुलोरा व शेंगा भरताना संरक्षित पाणी द्या.",
+        "hi": "मुख्यतः वर्षा आधारित; सूखे के समय फूल व फली भराव पर जीवन रक्षक सिंचाई दें।"
+      },
+      "fertilizer": {
+        "en": "NPK 30:60:30 kg/ha plus sulphur (20 kg/ha) as basal dose.",
+        "mr": "३०:६०:३० किलो एनपीके आणि २० किलो गंधक प्रति हेक्टरी पेरणीवेळी द्या.",
+        "hi": "बुवाई पर 30:60:30 किग्रा/हे. एनपीके और 20 किग्रा गंधक दें।"
+      },
+      "pests": {
+        "en": "Girdle beetle, Stem fly, Yellow mosaic virus. Control whitefly vectors early.",
+        "mr": "चक्रीभुंगा, खोडमाशी व पिवळा मोझॅक रोग. पांढरी माशीचे वेळेत नियंत्रण करा.",
+        "hi": "गर्डल बीटल, तना मक्खी और पीला मोज़ेक। सफेद मक्खी को शुरू में नियंत्रित करें।"
+      },
+      "harvesting": {
+        "en": "Harvest promptly when 90% pods turn brown-yellow to prevent shattering losses.",
+        "mr": "९०% शेंगा पिवळसर तपकिरी होताच काढणी करा जेणेकरून दाणे गळून नुकसान होणार नाही.",
+        "hi": "90% फलियां पीली-भूरी होने पर तुरंत कटाई करें ताकि दाने झड़ने से बचें।"
+      },
+      "yield": { "en": "20–30 q/ha", "mr": "२०–३० क्विं/हे.", "hi": "20–30 क्विं/हे." }
+    },
+    {
+      "id": "onion",
+      "category": "vegetables",
+      "season": "rabi",
+      "image": "assets/images/crop-onion.jpg",
+      "durationDays": "110-130",
+      "waterNeed": "medium",
+      "productionMt": 31,
+      "featured": true,
+      "name": { "en": "Onion", "mr": "कांदा", "hi": "प्याज" },
+      "scientificName": "Allium cepa",
+      "shortDesc": {
+        "en": "Flagship bulbous vegetable of Nashik, Pune, and Ahmednagar with strong storage value.",
+        "mr": "नाशिक, पुणे आणि नगर जिल्ह्याचे प्रमुख साठवणूकक्षम भाजीपाला नगदी पीक.",
+        "hi": "नासिक, पुणे और अहमदनगर की प्रमुख भंडारण योग्य सब्जी नकदी फसल।"
+      },
+      "description": {
+        "en": "Rabi onion gives the longest shelf life (4–6 months in ventilated chawls). Avoiding excess nitrogen late in the season prevents splitting and neck rot.",
+        "mr": "रब्बी (उन्हाळ) कांदा चाळीत ४ ते ६ महिने चांगला टिकतो. उशिरा अतिरिक्त नत्र देणे टाळल्यास जोडकांदे व मान कुजण्याचे प्रमाण घटते.",
+        "hi": "रबी प्याज हवादार भंडारगृह (चाल) में 4–6 महीने तक सुरक्षित रहता है। देर से अतिरिक्त नाइट्रोजन देने से बचें।"
+      },
+      "soil": {
+        "en": "Sandy loam to medium black well-drained soil; pH 6.0–7.0.",
+        "mr": "वालुकामय ते मध्यम काळी उत्तम निचऱ्याची जमीन; सामू ६.० ते ७.०.",
+        "hi": "बलुई दोमट से मध्यम काली अच्छी जल निकासी वाली मिट्टी; पीएच 6.0–7.0।"
+      },
+      "climate": {
+        "en": "Cool 15–25°C for vegetative growth; warmer 25–30°C during bulb maturity.",
+        "mr": "वाढीसाठी १५ ते २५°C थंड हवामान; कांदा पक्वतेसाठी २५ ते ३०°C तापमान.",
+        "hi": "बढ़वार के लिए 15–25°C ठंडा; कंद पकने के समय 25–30°C तापमान।"
+      },
+      "sowing": {
+        "en": "Rabi transplanting in Nov–Dec using 45-day healthy seedlings on raised beds.",
+        "mr": "गादीवाफ्यावरील ४५ दिवसांची निरोगी रोपे नोव्हेंबर-डिसेंबरमध्ये पुनर्लागवड करा.",
+        "hi": "उठी क्यारियों पर तैयार 45 दिन के स्वस्थ पौधों की नव-दिस में रोपाई करें।"
+      },
+      "irrigation": {
+        "en": "Light frequent drip/sprinkler irrigation; stop irrigation 15 days before harvest.",
+        "mr": "हलके पण नियमित पाणी द्या; काढणीपूर्वी १५ दिवस पाणी बंद करा.",
+        "hi": "हल्की व नियमित सिंचाई करें; खुदाई से 15 दिन पहले पानी बंद करें।"
+      },
+      "fertilizer": {
+        "en": "NPK 100:50:50 kg/ha plus 25 kg sulphur for pungency and keeping quality.",
+        "mr": "१००:५०:५० किलो एनपीके आणि चांगल्या टिकाऊपणासाठी २५ किलो गंधक प्रति हेक्टरी.",
+        "hi": "100:50:50 किग्रा/हे. एनपीके तथा बेहतर भंडारण हेतु 25 किग्रा गंधक।"
+      },
+      "pests": {
+        "en": "Thrips, Purple blotch, Stemphylium blight. Use blue sticky traps and rotate fungicides.",
+        "mr": "फुलकिडे व करपा रोग. निळे चिकट सापळे वापरा व बुरशीनाशकांची आलटून पालटून फवारणी करा.",
+        "hi": "थ्रिप्स, बैंगनी धब्बा और झुलसा। नीले चिपचिपे ट्रैप लगाएं।"
+      },
+      "harvesting": {
+        "en": "Harvest when 50–70% tops fall over; shade-cure 10–12 days before chawl storage.",
+        "mr": "५०-७०% पात पडल्यावर काढणी करा आणि सावलीत १०-१२ दिवस सुकवून चाळीत साठवा.",
+        "hi": "50–70% पत्तियां गिरने पर खुदाई करें और छांव में 10–12 दिन सुखाकर भंडारित करें।"
+      },
+      "yield": { "en": "220–300 q/ha", "mr": "२२०–३०० क्विं/हे.", "hi": "220–300 क्विं/हे." }
+    },
+    {
+      "id": "tomato",
+      "category": "vegetables",
+      "season": "zaid",
+      "image": "assets/images/crop-tomato.jpg",
+      "durationDays": "95-120",
+      "waterNeed": "medium",
+      "productionMt": 21,
+      "featured": false,
+      "name": { "en": "Tomato", "mr": "टोमॅटो", "hi": "टमाटर" },
+      "scientificName": "Solanum lycopersicum",
+      "shortDesc": {
+        "en": "High-return staked vegetable crop suited for Kharif, Rabi, and summer cycles.",
+        "mr": "तिन्ही हंगामांत बांबू-तारेच्या आधार व मल्चिंगसह चांगला नफा देणारे भाजीपाला पीक.",
+        "hi": "मल्चिंग और मचान विधि से तीनों मौसम में अच्छा लाभ देने वाली सब्जी फसल।"
+      },
+      "description": {
+        "en": "Mulching, staking, and drip fertigation double marketable tomato yields while reducing fungal disease splash and weed pressure.",
+        "mr": "मल्चिंग पेपर, आधार (स्टेकिंग) आणि ठिबकद्वारे खते दिल्यास टोमॅटोचे उत्पादन दुप्पट होते आणि बुरशीजन्य रोग कमी होतात.",
+        "hi": "मल्चिंग, सहारा (स्टेकिंग) और ड्रिप फर्टिगेशन से टमाटर की उपज दोगुनी होती है और फफूंद रोग घटते हैं।"
+      },
+      "soil": {
+        "en": "Fertile sandy loam soil with excellent drainage; pH 6.0–7.0.",
+        "mr": "सुपीक व उत्तम निचऱ्याची मध्यम जमीन; सामू ६.० ते ७.०.",
+        "hi": "उपजाऊ और उत्तम जल निकासी वाली दोमट मिट्टी; पीएच 6.0–7.0।"
+      },
+      "climate": {
+        "en": "20–28°C optimal for fruit setting; extreme heat (>36°C) causes flower drop.",
+        "mr": "फळधारणेसाठी २० ते २८°C तापमान उत्तम; ३६°C पेक्षा जास्त उष्णतेत फुलगळ होते.",
+        "hi": "फल बनने के लिए 20–28°C उपयुक्त; 36°C से अधिक गर्मी में फूल झड़ते हैं।"
+      },
+      "sowing": {
+        "en": "Transplant 25-day pro-tray seedlings on silver-black mulch raised beds.",
+        "mr": "प्रो-ट्रेमधील २५ दिवसांची रोपे सिल्व्हर-ब्लॅक मल्चिंगवरील गादीवाफ्यावर लावा.",
+        "hi": "प्रो-ट्रे में तैयार 25 दिन के पौधे मल्चिंग वाली उठी क्यारियों पर लगाएं।"
+      },
+      "irrigation": {
+        "en": "Consistent drip irrigation prevents blossom-end rot and fruit cracking.",
+        "mr": "नियमित ठिबक पाण्यामुळे फळे तडकणे व काळा टिपका रोग टाळता येतो.",
+        "hi": "नियमित ड्रिप सिंचाई से फल फटने व ब्लॉसम-एंड रॉट की समस्या दूर होती है।"
+      },
+      "fertilizer": {
+        "en": "NPK 120:60:80 kg/ha plus calcium nitrate and boron during fruiting.",
+        "mr": "१२०:६०:८० किलो एनपीके व फळधारणेवेळी कॅल्शियम नायट्रेट आणि बोरॉन द्या.",
+        "hi": "120:60:80 किग्रा/हे. एनपीके और फल अवस्था में कैल्शियम नाइट्रेट व बोरॉन।"
+      },
+      "pests": {
+        "en": "Tuta absoluta, Fruit borer, Leaf curl virus. Use yellow sticky traps and insect-proof net nurseries.",
+        "mr": "टूटा अ‍ॅबसोल्यूटा, फळपोखरणारी अळी व पर्णगुच्छ विषाणू. कीडरोधक जाळीची रोपवाटिका वापरा.",
+        "hi": "टूटा एब्सोल्यूटा, फल छेदक व पत्तियों का सिकुड़ना। पीले चिपचिपे ट्रैप लगाएं।"
+      },
+      "harvesting": {
+        "en": "Pick at breaker/pink stage for distant markets or full red for local sale.",
+        "mr": "लांबच्या बाजारासाठी अर्धवट लाल (ब्रेकर) अवस्थेत व स्थानिक विक्रीसाठी पूर्ण लाल टोमॅटो तोडा.",
+        "hi": "दूर की मंडी के लिए हल्के लाल (ब्रेकर) व स्थानीय बिक्री हेतु पूर्ण लाल तोड़ें।"
+      },
+      "yield": { "en": "350–550 q/ha", "mr": "३५०–५५० क्विं/हे.", "hi": "350–550 क्विं/हे." }
+    },
+    {
+      "id": "grapes",
+      "category": "fruits",
+      "season": "rabi",
+      "image": "assets/images/crop-grapes.jpg",
+      "durationDays": "135-155",
+      "waterNeed": "medium",
+      "productionMt": 3.8,
+      "featured": false,
+      "name": { "en": "Grapes", "mr": "द्राक्षे", "hi": "अंगूर" },
+      "scientificName": "Vitis vinifera",
+      "shortDesc": {
+        "en": "Export-grade horticultural crop centered in Nashik, Sangli, and Solapur.",
+        "mr": "नाशिक, सांगली आणि सोलापूरमधील निर्यातक्षम व उच्च उत्पन्न देणारे फळपीक.",
+        "hi": "नासिक, सांगली और सोलापुर में निर्यात योग्य प्रमुख बागवानी फसल।"
+      },
+      "description": {
+        "en": "India's grape capital Nashik leverages cool dry winters after October pruning to deliver crisp, high-Brix table grapes for domestic and European export markets.",
+        "mr": "ऑक्टोबर छाटणीनंतरच्या थंड व कोरड्या हवामानामुळे नाशिकमध्ये उत्कृष्ट गोडीची आणि निर्यातक्षम द्राक्षे तयार होतात.",
+        "hi": "अक्टूबर छंटाई के बाद ठंडे व शुष्क मौसम में नासिक में उच्च गुणवत्ता वाले निर्यात योग्य अंगूर तैयार होते हैं।"
+      },
+      "soil": {
+        "en": "Well-drained loamy soil; avoid salinity (EC < 1.0 dS/m); pH 6.5–7.5.",
+        "mr": "उत्तम निचऱ्याची क्षारमुक्त मध्यम जमीन (ईसी १.० पेक्षा कमी); सामू ६.५ ते ७.५.",
+        "hi": "क्षारमुक्त अच्छी जल निकासी वाली दोमट मिट्टी; पीएच 6.5–7.5।"
+      },
+      "climate": {
+        "en": "Dry sunny days 25–35°C with cool nights 12–18°C for sweetness and colour.",
+        "mr": "गोडी व रंगासाठी दिवसा २५-३५°C कोरडे हवामान व रात्री १२-१८°C थंडावा.",
+        "hi": "मिठास व रंग हेतु दिन में 25–35°C शुष्क और रात में 12–18°C ठंडक।"
+      },
+      "sowing": {
+        "en": "Dual annual pruning cycle: April (foundation) and October (fruit pruning).",
+        "mr": "वार्षिक दोन छाटणी पद्धत: एप्रिल (खरड छाटणी) आणि ऑक्टोबर (गोडी बहार छाटणी).",
+        "hi": "वार्षिक दो छंटाई: अप्रैल (आधार छंटाई) और अक्टूबर (फल छंटाई)।"
+      },
+      "irrigation": {
+        "en": "Precision drip irrigation guided by tensiometers; restrict water before harvest to raise Brix.",
+        "mr": "ठिबकद्वारे अचूक पाणी द्या; गोडी वाढवण्यासाठी काढणीपूर्वी पाणी कमी करा.",
+        "hi": "ड्रिप से सटीक सिंचाई करें; मिठास बढ़ाने के लिए तुड़ाई से पहले पानी कम करें।"
+      },
+      "fertilizer": {
+        "en": "Fertigation schedule tailored to canopy growth, berry setting, and veraison using petiole tests.",
+        "mr": "देठ परीक्षणानुसार फळवाढ व रंग येण्याच्या अवस्थेत विद्राव्य खते द्या.",
+        "hi": "पत्ती डंठल जांच के अनुसार विभिन्न चरणों में घुलनशील उर्वरक दें।"
+      },
+      "pests": {
+        "en": "Downy mildew, Powdery mildew, Mealybug, Thrips. Follow GAP residue-free guidelines.",
+        "mr": "डाऊनी मिल्ड्यू, भुरी रोग, मिलीबग व फुलकिडे. अवशेषमुक्त जीएपी मार्गदर्शक तत्त्वे पाळा.",
+        "hi": "डाउनी मिल्ड्यू, चूर्णिल आसिता, मिलीबग व थ्रिप्स। जीएपी मानकों का पालन करें।"
+      },
+      "harvesting": {
+        "en": "Harvest early morning when TSS reaches 16–18°Brix for crisp texture and export compliance.",
+        "mr": "टीएसएस १६-१८ ब्रिक्स झाल्यावर सकाळी थंड वेळी घड काढणी करा.",
+        "hi": "16–18° ब्रिक्स मिठास होने पर सुबह ठंडे समय में गुच्छे काटें।"
+      },
+      "yield": { "en": "22–32 t/ha", "mr": "२२–३२ टन/हे.", "hi": "22–32 टन/हे." }
+    }
+  ]
+}

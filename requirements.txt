@@ -1,0 +1,16 @@
+# ==============================================================================
+# AgriConnect – Python Requirements
+# ==============================================================================
+# Note: AgriConnect is a FRONTEND-ONLY web application (HTML5, CSS3, Vanilla JS,
+# Bootstrap 5, Chart.js, Three.js, local JSON datasets).
+#
+# No backend framework (Flask/Django/FastAPI) or database driver is required to
+# run the website. Python 3.10+ standard library provides:
+#   - Local HTTP dev server: python -m http.server 8080 --bind 127.0.0.1
+#   - Unit & data tests:   python tests/unit-tests/test_data_integrity.py
+#
+# The package below is ONLY required for running the automated Playwright E2E
+# and responsive QA test suite (tests/frontend-tests/verify_agriconnect.py).
+# ==============================================================================
+
+playwright>=1.45.0

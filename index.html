@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AgriConnect – Premium multilingual agriculture information portal for Indian farmers with crop guides, seasonal farming, weather awareness, mandi insights, government schemes, Chart.js dashboards and interactive 3D agronomy.">
+  <title>AgriConnect | Modern Agriculture Information Portal</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231a6b3c'/%3E%3Cpath d='M32 14c-8 10-12 18-12 24a12 12 0 0 0 24 0c0-6-4-14-12-24z' fill='%238ee8ad'/%3E%3Cpath d='M32 22v26' stroke='%231a6b3c' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <script src="js/storage.js"></script>
+  <script src="js/theme.js"></script>
+</head>
+<body data-page="home" data-page-title-key="meta.tagline">
+  <div id="site-navbar-host"></div>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="hero-bg" style="background-image: url('assets/images/hero-farm.jpg'), linear-gradient(135deg, #134628 0%, #1d6b3c 60%, #19564f 100%);"></div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-12 col-lg-7">
+            <div class="hero-kicker">
+              <span class="live-dot" aria-hidden="true"></span>
+              <span data-i18n="home.heroKicker">Digital Agriculture Companion for Indian Farmers</span>
+            </div>
+            <h1 class="hero-title">
+              <span data-i18n="home.heroTitle">Smart Farming Knowledge for a</span>
+              <span class="accent-text d-block" data-i18n="home.heroTitleAccent">Prosperous Harvest</span>
+            </h1>
+            <p class="hero-subtitle" data-i18n="home.heroSubtitle">
+              Access crop cultivation guides, Kharif–Rabi–Zaid calendars, sample weather & mandi awareness, government schemes, and interactive 3D agronomy visuals in English, Marathi, and Hindi.
+            </p>
+            <div class="d-flex flex-wrap gap-3 hero-actions">
+              <a href="pages/crops.html" class="btn btn-agri-primary btn-lg">
+                <i class="bi bi-compass"></i>
+                <span data-i18n="common.exploreCrops">Explore Agriculture</span>
+              </a>
+              <a href="#three-lab-section" class="btn btn-agri-glass btn-lg">
+                <i class="bi bi-box"></i>
+                <span data-i18n="home.heroSecondaryCta">Explore 3D Farm Lab</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-5">
+            <div class="hero-glass-widget float-gentle">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <div>
+                  <h2 class="h5 mb-0 text-white" data-i18n="home.widgetTitle">Quick Agro Snapshot</h2>
+                  <small class="text-muted-light" data-i18n="home.widgetSample">Illustrative sample overview</small>
+                </div>
+                <span class="badge bg-warning text-dark" data-i18n="common.sampleBadge">Sample Data</span>
+              </div>
+
+              <div class="row g-3 mb-3">
+                <div class="col-6">
+                  <div class="p-3 rounded-3" style="background: rgba(255,255,255,0.12);">
+                    <div class="small text-muted-light" data-i18n="home.widgetTempLabel">Pune Region</div>
+                    <div class="fs-3 fw-bold text-white" id="hero-widget-temp">27°C</div>
+                    <div class="small text-warning" id="hero-widget-cond">Partly Cloudy</div>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="p-3 rounded-3" style="background: rgba(255,255,255,0.12);">
+                    <div class="small text-muted-light" data-i18n="home.widgetSeasonLabel">Active Season</div>
+                    <div class="fs-5 fw-bold text-white mt-1" data-i18n="home.widgetSeasonVal">Rabi (Winter)</div>
+                    <div class="small" style="color: #8ee8ad;" data-i18n="seasons.rabi">Rabi</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="d-grid gap-2">
+                <a href="pages/weather.html" class="d-flex align-items-center justify-content-between p-2 px-3 rounded-3 text-white" style="background: rgba(255,255,255,0.1);">
+                  <span><i class="bi bi-cloud-sun me-2 text-warning"></i><span data-i18n="nav.weather">Weather</span></span>
+                  <i class="bi bi-arrow-right"></i>
+                </a>
+                <a href="pages/market.html" class="d-flex align-items-center justify-content-between p-2 px-3 rounded-3 text-white" style="background: rgba(255,255,255,0.1);">
+                  <span><i class="bi bi-graph-up-arrow me-2" style="color:#8ee8ad;"></i><span data-i18n="nav.market">Market</span></span>
+                  <i class="bi bi-arrow-right"></i>
+                </a>
+                <a href="pages/schemes.html" class="d-flex align-items-center justify-content-between p-2 px-3 rounded-3 text-white" style="background: rgba(255,255,255,0.1);">
+                  <span><i class="bi bi-bank me-2 text-info"></i><span data-i18n="nav.schemes">Schemes</span></span>
+                  <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Animated Stats Strip -->
+    <section class="section-pad-sm">
+      <div class="container">
+        <div class="row g-3 g-md-4">
+          <div class="col-6 col-lg-3" data-reveal>
+            <div class="glass-panel stat-card text-center">
+              <div class="stat-icon mx-auto"><i class="bi bi-flower1"></i></div>
+              <div class="stat-value" data-counter="8" data-counter-suffix="+">8+</div>
+              <div class="stat-label" data-i18n="home.statCrops">Detailed Crop Guides</div>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3" data-reveal>
+            <div class="glass-panel stat-card text-center stagger-1">
+              <div class="stat-icon mx-auto"><i class="bi bi-bank"></i></div>
+              <div class="stat-value" data-counter="6" data-counter-suffix="+">6+</div>
+              <div class="stat-label" data-i18n="home.statSchemes">Verified Govt. Schemes</div>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3" data-reveal>
+            <div class="glass-panel stat-card text-center stagger-2">
+              <div class="stat-icon mx-auto"><i class="bi bi-translate"></i></div>
+              <div class="stat-value" data-counter="3">3</div>
+              <div class="stat-label" data-i18n="home.statLanguages">Regional Languages</div>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3" data-reveal>
+            <div class="glass-panel stat-card text-center stagger-3">
+              <div class="stat-icon mx-auto"><i class="bi bi-box"></i></div>
+              <div class="stat-value" data-counter="3">3</div>
+              <div class="stat-label" data-i18n="home.statScenes">Interactive 3D Models</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Crops -->
+    <section class="section-pad">
+      <div class="container">
+        <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4" data-reveal>
+          <div>
+            <span class="section-eyebrow" data-i18n="home.featuredEyebrow">Crop Library</span>
+            <h2 class="section-title" data-i18n="home.featuredTitle">Featured Crops of Maharashtra & India</h2>
+            <p class="section-subtitle mb-0" data-i18n="home.featuredSubtitle">Explore soil needs, irrigation schedules, NPK guidance, pest care, and harvest maturity.</p>
+          </div>
+          <a href="pages/crops.html" class="btn btn-agri-outline">
+            <span data-i18n="common.viewAll">View All</span>
+            <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+        <div class="row g-4" id="home-featured-crops"></div>
+      </div>
+    </section>
+
+    <!-- Seasonal Recommendations -->
+    <section class="section-pad surface-band">
+      <div class="container">
+        <div class="text-center mx-auto mb-5" style="max-width: 650px;" data-reveal>
+          <span class="section-eyebrow" data-i18n="home.seasonalEyebrow">Farming Calendar</span>
+          <h2 class="section-title" data-i18n="home.seasonalTitle">Plan Every Season with Confidence</h2>
+          <p class="section-subtitle mx-auto mb-0" data-i18n="home.seasonalSubtitle">Aligned timelines across Kharif, Rabi, and Zaid cultivation cycles.</p>
+        </div>
+        <div class="row g-4" id="home-seasonal-cards"></div>
+      </div>
+    </section>
+
+    <!-- Interactive Three.js Agronomy 3D Lab -->
+    <section class="section-pad" id="three-lab-section">
+      <div class="container">
+        <div class="mb-4" data-reveal>
+          <span class="section-eyebrow" data-i18n="home.labEyebrow">Interactive 3D Agronomy</span>
+          <h2 class="section-title" data-i18n="home.labTitle">Explore Crop Growth, Roots & Smart Farm in 3D</h2>
+          <p class="section-subtitle mb-0" data-i18n="home.labSubtitle">Drag to rotate, scroll or pinch to zoom, and tap highlighted elements to inspect agricultural science interactively.</p>
+        </div>
+
+        <div class="three-stage-wrap" id="home-three-lab" data-reveal="zoom">
+          <div class="three-canvas-host" aria-label="Interactive 3D agricultural visualization"></div>
+
+          <div class="three-hud-top">
+            <div class="d-flex flex-wrap gap-2">
+              <button type="button" class="three-pill-btn active" data-three-scene="crop">
+                <i class="bi bi-flower3"></i><span data-i18n="three.sceneCrop">Crop Growth</span>
+              </button>
+              <button type="button" class="three-pill-btn" data-three-scene="soil">
+                <i class="bi bi-layers"></i><span data-i18n="three.sceneSoil">Soil & Roots</span>
+              </button>
+              <button type="button" class="three-pill-btn" data-three-scene="farm">
+                <i class="bi bi-truck"></i><span data-i18n="three.sceneFarm">Smart Farm</span>
+              </button>
+            </div>
+            <div class="d-flex gap-2">
+              <button type="button" class="three-pill-btn" data-three-toggle-rotate><i class="bi bi-pause-fill"></i><span data-i18n="three.pause">Pause</span></button>
+              <button type="button" class="three-pill-btn" data-three-reset><i class="bi bi-arrow-counterclockwise"></i><span data-i18n="three.reset">Reset</span></button>
+            </div>
+          </div>
+
+          <div class="three-hud-bottom">
+            <div class="three-info-card">
+              <div class="fw-bold mb-1" data-three-info-title data-i18n="three.infoDefaultTitle">Interactive Agronomy Model</div>
+              <div class="text-agri-muted" style="font-size:0.8rem;" data-three-info-desc data-i18n="three.infoDefaultDesc">Tap any glowing hotspot to inspect details.</div>
+              <div class="mt-2 pt-2 border-top border-agri d-flex align-items-center gap-2" data-three-stage-bar>
+                <span class="small fw-semibold" data-i18n="three.stageSeed">Seed</span>
+                <input type="range" class="form-range mb-0" min="0" max="4" step="1" value="3" data-three-stage-slider aria-label="Crop growth stage">
+                <span class="small fw-semibold" data-i18n="three.stageHarvest">Harvest</span>
+              </div>
+            </div>
+            <span class="three-pill-btn d-none d-md-inline-flex" style="cursor:default;"><i class="bi bi-hand-index-thumb"></i><span data-i18n="three.hint">Drag to rotate • Scroll to zoom</span></span>
+          </div>
+
+          <div class="three-loader">
+            <div class="spinner-border text-success mb-2" role="status"></div>
+            <div class="small fw-semibold" data-i18n="three.loading">Initializing interactive 3D agronomy scene...</div>
+          </div>
+
+          <div class="three-fallback" style="display:none;">
+            <i class="bi bi-box display-5 text-agri-primary mb-2"></i>
+            <h3 class="h5" data-i18n="three.fallbackTitle">Interactive 3D Preview Unavailable</h3>
+            <p class="small mb-0 mx-auto" style="max-width:420px;" data-i18n="three.fallbackDesc">WebGL or Three.js could not start on this device.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Insights Cards -->
+    <section class="section-pad surface-band">
+      <div class="container">
+        <div class="mb-4" data-reveal>
+          <span class="section-eyebrow" data-i18n="home.insightsEyebrow">Awareness Highlights</span>
+          <h2 class="section-title" data-i18n="home.insightsTitle">Weather, Market & Scheme Snapshots</h2>
+          <p class="section-subtitle mb-0" data-i18n="home.insightsSubtitle">Clear sample indicators distinguish illustrative figures from verified official sources.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-12 col-md-4" data-reveal>
+            <div class="glass-panel-strong p-4 h-100 d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-start mb-3">
+                <div class="stat-icon mb-0"><i class="bi bi-cloud-sun-fill"></i></div>
+                <span class="season-pill season-zaid" data-i18n="common.sampleBadge">Sample Data</span>
+              </div>
+              <h3 class="h5" data-i18n="home.weatherCardTitle">Weather Awareness</h3>
+              <p class="small mb-4" data-i18n="home.weatherCardDesc">Track regional temperatures, humidity, rainfall, and practical field advisories.</p>
+              <a href="pages/weather.html" class="btn btn-agri-outline mt-auto"><span data-i18n="nav.weather">Weather</span><i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4" data-reveal>
+            <div class="glass-panel-strong p-4 h-100 d-flex flex-column stagger-1">
+              <div class="d-flex justify-content-between align-items-start mb-3">
+                <div class="stat-icon mb-0"><i class="bi bi-graph-up-arrow"></i></div>
+                <span class="season-pill season-zaid" data-i18n="common.sampleBadge">Sample Data</span>
+              </div>
+              <h3 class="h5" data-i18n="home.marketCardTitle">Market & MSP Insights</h3>
+              <p class="small mb-4" data-i18n="home.marketCardDesc">Compare illustrative mandi prices against MSP references and 6-month charts.</p>
+              <a href="pages/market.html" class="btn btn-agri-outline mt-auto"><span data-i18n="nav.market">Market</span><i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4" data-reveal>
+            <div class="glass-panel-strong p-4 h-100 d-flex flex-column stagger-2">
+              <div class="d-flex justify-content-between align-items-start mb-3">
+                <div class="stat-icon mb-0"><i class="bi bi-bank2"></i></div>
+                <span class="season-pill season-kharif" data-i18n="common.officialPortal">Official Portal</span>
+              </div>
+              <h3 class="h5" data-i18n="home.schemesCardTitle">Government Schemes</h3>
+              <p class="small mb-4" data-i18n="home.schemesCardDesc">Browse eligibility, required documents, and official links for PM-KISAN & PMFBY.</p>
+              <a href="pages/schemes.html" class="btn btn-agri-outline mt-auto"><span data-i18n="nav.schemes">Schemes</span><i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chart.js Analytics Preview -->
+    <section class="section-pad">
+      <div class="container">
+        <div class="mb-4" data-reveal>
+          <span class="section-eyebrow" data-i18n="home.analyticsEyebrow">Data Dashboard</span>
+          <h2 class="section-title" data-i18n="home.analyticsTitle">Agricultural Trends at a Glance</h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-12 col-lg-7" data-reveal>
+            <div class="chart-card">
+              <h3 class="h6 fw-bold mb-3" data-i18n="home.chartProdTitle">Crop Production Comparison (Million Tonnes — Illustrative)</h3>
+              <div class="chart-stage"><canvas id="home-chart-production" aria-label="Crop production comparison chart"></canvas></div>
+            </div>
+          </div>
+          <div class="col-12 col-lg-5" data-reveal>
+            <div class="chart-card">
+              <h3 class="h6 fw-bold mb-3" data-i18n="home.chartSeasonTitle">Crops by Primary Season</h3>
+              <div class="chart-stage"><canvas id="home-chart-seasons" aria-label="Seasonal crop distribution chart"></canvas></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Farmer Support CTA + Testimonials -->
+    <section class="section-pad surface-band">
+      <div class="container">
+        <div class="glass-panel-strong p-4 p-lg-5 mb-5" data-reveal>
+          <div class="row align-items-center g-4">
+            <div class="col-12 col-lg-7">
+              <span class="section-eyebrow" data-i18n="home.supportEyebrow">Farmer Support</span>
+              <h2 class="section-title" data-i18n="home.supportTitle">Trusted Guidance When You Need It</h2>
+              <p class="mb-4" data-i18n="home.supportSubtitle">Kisan Call Centre (1800-180-1551), pest awareness guides, FAQs, and multilingual support resources.</p>
+              <div class="d-flex flex-wrap gap-3">
+                <a href="pages/support.html" class="btn btn-agri-primary"><i class="bi bi-headset"></i><span data-i18n="nav.support">Support</span></a>
+                <a href="tel:18001801551" class="btn btn-agri-outline"><i class="bi bi-telephone"></i><span>1800-180-1551</span></a>
+              </div>
+            </div>
+            <div class="col-12 col-lg-5">
+              <img src="assets/images/farmer-support.jpg" alt="Indian farmer inspecting field" class="rounded-4 shadow-sm w-100" style="aspect-ratio: 4/3; object-fit: cover;" loading="lazy" onerror="this.style.display='none'">
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center mb-4" data-reveal>
+          <span class="section-eyebrow" data-i18n="home.testimonialsEyebrow">Community Awareness</span>
+          <h2 class="section-title" data-i18n="home.testimonialsTitle">Stories from Progressive Farmers</h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-12 col-md-4" data-reveal>
+            <div class="feature-tile">
+              <i class="bi bi-quote fs-2 text-agri-accent"></i>
+              <p class="small mb-3" data-i18n="home.t1Quote"></p>
+              <div class="fw-bold" data-i18n="home.t1Name">Rameshwar Patil</div>
+              <small class="text-agri-muted" data-i18n="home.t1Role"></small>
+            </div>
+          </div>
+          <div class="col-12 col-md-4" data-reveal>
+            <div class="feature-tile stagger-1">
+              <i class="bi bi-quote fs-2 text-agri-accent"></i>
+              <p class="small mb-3" data-i18n="home.t2Quote"></p>
+              <div class="fw-bold" data-i18n="home.t2Name">Sunita Deshmukh</div>
+              <small class="text-agri-muted" data-i18n="home.t2Role"></small>
+            </div>
+          </div>
+          <div class="col-12 col-md-4" data-reveal>
+            <div class="feature-tile stagger-2">
+              <i class="bi bi-quote fs-2 text-agri-accent"></i>
+              <p class="small mb-3" data-i18n="home.t3Quote"></p>
+              <div class="fw-bold" data-i18n="home.t3Name">Mahesh Kulkarni</div>
+              <small class="text-agri-muted" data-i18n="home.t3Role"></small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-host"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/language.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/skeletons.js"></script>
+  <script src="js/bookmarks.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/three-scenes.js"></script>
+  <script src="js/bg-3d.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
